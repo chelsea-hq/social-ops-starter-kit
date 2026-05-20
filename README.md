@@ -37,6 +37,12 @@ open content/review/index.html
 The demo creates a local approval gallery from fictional assets. Nothing is
 posted, uploaded, emailed, or sent anywhere.
 
+Before publishing a customized version:
+
+```bash
+python3 scripts/release_audit.py
+```
+
 ## What This Does
 
 ```mermaid
@@ -56,6 +62,8 @@ flowchart LR
 - Turns messy source material into reviewable content packets.
 - Makes video repurposing repeatable with explicit intro, outro, captions, logo,
   lower-third, aspect-ratio, and QA decisions.
+- Supports SEO, AEO, and GEO-style answer-first content reuse without bundling
+  someone else's branded framework.
 - Gives agents clear approval gates before anything goes live.
 - Lets teams add Google Drive, GHL, ManyChat, Hyperframes, or other providers
   later without committing keys.
@@ -190,6 +198,7 @@ templates/    Copy-forward asset templates
 integrations/ Optional dry-run adapters
 scripts/      Script contracts and future CLIs
 examples/     Sanitized sample brand examples
+PROVENANCE_AND_IP.md  Public-release and borrowed-framework safety
 ```
 
 ## Brand Setup Modes

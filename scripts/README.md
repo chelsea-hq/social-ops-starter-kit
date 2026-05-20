@@ -23,6 +23,10 @@ build_approval_gallery.py
 scan_sensitive.py
   Scan the kit for likely secrets and configured private terms before sharing.
 
+release_audit.py
+  Scan for obvious borrowed-framework, private-provenance, TODO, and long-quote
+  markers before a public release.
+
 package_starter_kit.sh
   Run the sensitive scan and create a zip from committed files when git exists.
 ```
@@ -49,6 +53,13 @@ export-approved
 python3 scripts/doctor.py
 python3 scripts/run_demo.py
 open content/review/index.html
+```
+
+## Before Public Release
+
+```bash
+python3 scripts/scan_sensitive.py .
+python3 scripts/release_audit.py
 ```
 
 ## Script Rules

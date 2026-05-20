@@ -47,6 +47,16 @@ Use these labels in briefs, drafts, and approval packets:
 5. Run `python3 scripts/scan_sensitive.py .`.
 6. Review the output manually. A clean scan helps, but it does not replace
    judgment.
+7. Run `python3 scripts/release_audit.py` and review
+   `PROVENANCE_AND_IP.md` if any templates, frameworks, or notes came from
+   outside sources.
+
+## Borrowed Frameworks And Obsidian Notes
+
+Do not publish exact language, diagrams, or distinctive frameworks copied from
+paid courses, private communities, client work, newsletters, books, or personal
+vault notes unless you have permission. Rewrite those materials as generic
+operating patterns or remove them before sharing.
 
 ## Integration Rule
 

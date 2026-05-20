@@ -9,71 +9,71 @@ clearly labeled.
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Zernio / Late | Schedule approved social posts | `TODO` | Referral if applicable |  |
-| Metricool | Social planning and reporting | `TODO` | Referral if applicable |  |
-| Buffer / Later | Social scheduling alternatives | `TODO` | Referral if applicable |  |
+| Zernio / Late | Schedule approved social posts | optional link | Referral if applicable |  |
+| Metricool | Social planning and reporting | optional link | Referral if applicable |  |
+| Buffer / Later | Social scheduling alternatives | optional link | Referral if applicable |  |
 
 ## CRM / Funnels
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| GoHighLevel | CRM, pipelines, workflows, calendars | `TODO` | Referral if applicable |  |
-| ManyChat | Comment/DM keyword automation | `TODO` | Referral if applicable |  |
+| GoHighLevel | CRM, pipelines, workflows, calendars | optional link | Referral if applicable |  |
+| ManyChat | Comment/DM keyword automation | optional link | Referral if applicable |  |
 
 ## Email / Newsletter
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Beehiiv | Newsletter publishing | `TODO` | Referral if applicable |  |
-| Resend | Transactional email | `TODO` | Referral if applicable |  |
-| ConvertKit / Kit | Creator newsletter alternative | `TODO` | Referral if applicable |  |
+| Beehiiv | Newsletter publishing | optional link | Referral if applicable |  |
+| Resend | Transactional email | optional link | Referral if applicable |  |
+| ConvertKit / Kit | Creator newsletter alternative | optional link | Referral if applicable |  |
 
 ## Video / Repurposing
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Descript | Editing and transcript review | `TODO` | Referral if applicable |  |
-| OpusClip | Auto-clipping benchmark/backup | `TODO` | Referral if applicable |  |
+| Descript | Editing and transcript review | optional link | Referral if applicable |  |
+| OpusClip | Auto-clipping benchmark/backup | optional link | Referral if applicable |  |
 | Remotion | Programmatic video rendering | https://www.remotion.dev/ | Normal link |  |
 | ffmpeg | Video processing | https://ffmpeg.org/ | Normal link |  |
-| Hyperframes | AI-assisted video editing and motion workflows | `TODO` | Referral if applicable |  |
-| Kie.ai | Media generation APIs | `TODO` | Referral if applicable |  |
-| fal.ai | Image/video model gateway | `TODO` | Referral if applicable |  |
-| Runway | AI video generation | `TODO` | Referral if applicable |  |
-| HeyGen | Avatar/video generation | `TODO` | Referral if applicable |  |
-| Suno | Music generation | `TODO` | Referral if applicable |  |
-| ElevenLabs | Voiceover and narration | `TODO` | Referral if applicable |  |
+| Hyperframes | AI-assisted video editing and motion workflows | optional link | Referral if applicable |  |
+| Kie.ai | Media generation APIs | optional link | Referral if applicable |  |
+| fal.ai | Image/video model gateway | optional link | Referral if applicable |  |
+| Runway | AI video generation | optional link | Referral if applicable |  |
+| HeyGen | Avatar/video generation | optional link | Referral if applicable |  |
+| Suno | Music generation | optional link | Referral if applicable |  |
+| ElevenLabs | Voiceover and narration | optional link | Referral if applicable |  |
 
 ## Research / Data / Transcripts
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Apify | Public-data actors and social/creator scrapes | `TODO` | Referral if applicable |  |
-| Exa | Cited research and source discovery | `TODO` | Referral if applicable |  |
-| Firecrawl | Public page extraction and crawls | `TODO` | Referral if applicable |  |
-| Supadata | URL transcript/source extraction | `TODO` | Referral if applicable |  |
-| Pexels | Stock photos and videos | `TODO` | Normal or referral if applicable |  |
-| Pixabay | Stock photos and videos | `TODO` | Normal or referral if applicable |  |
-| Deepgram | Speech-to-text | `TODO` | Referral if applicable |  |
-| AssemblyAI | Speech-to-text | `TODO` | Referral if applicable |  |
+| Apify | Public-data actors and social/creator scrapes | optional link | Referral if applicable |  |
+| Exa | Cited research and source discovery | optional link | Referral if applicable |  |
+| Firecrawl | Public page extraction and crawls | optional link | Referral if applicable |  |
+| Supadata | URL transcript/source extraction | optional link | Referral if applicable |  |
+| Pexels | Stock photos and videos | optional link | Normal or referral if applicable |  |
+| Pixabay | Stock photos and videos | optional link | Normal or referral if applicable |  |
+| Deepgram | Speech-to-text | optional link | Referral if applicable |  |
+| AssemblyAI | Speech-to-text | optional link | Referral if applicable |  |
 
 ## Design / Lead Magnets
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Canva | Carousels, lead magnets, social graphics | `TODO` | Referral if applicable |  |
-| Gamma | Lead magnet and deck drafts | `TODO` | Referral if applicable |  |
-| Adobe | Asset editing and export workflows | `TODO` | Normal or referral if applicable |  |
-| Aura / design.md library | Design.md reference systems | `TODO` | Normal or referral if applicable |  |
-| Google Stitch | Design exploration | `TODO` | Normal or referral if applicable |  |
+| Canva | Carousels, lead magnets, social graphics | optional link | Referral if applicable |  |
+| Gamma | Lead magnet and deck drafts | optional link | Referral if applicable |  |
+| Adobe | Asset editing and export workflows | optional link | Normal or referral if applicable |  |
+| Aura / design.md library | Design.md reference systems | optional link | Normal or referral if applicable |  |
+| Google Stitch | Design exploration | optional link | Normal or referral if applicable |  |
 
 ## Hosting / Data
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
-| Vercel | Web previews and deploys | `TODO` | Referral if applicable |  |
-| Supabase | Database/storage/auth | `TODO` | Referral if applicable |  |
-| Google Drive | Shared asset folders | `TODO` | Normal link |  |
+| Vercel | Web previews and deploys | optional link | Referral if applicable |  |
+| Supabase | Database/storage/auth | optional link | Referral if applicable |  |
+| Google Drive | Shared asset folders | optional link | Normal link |  |
 
 ## Disclosure Template
 

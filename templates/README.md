@@ -22,3 +22,4 @@ Recommended workflow:
 - `provider-readiness.md`
 - `drive-export-manifest.md`
 - `video-repurpose-render-spec.md`
+- `provenance-log.md`

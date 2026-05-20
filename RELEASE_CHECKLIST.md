@@ -7,6 +7,9 @@ template repo, shared zip, Codex skill pack, or Claude Code starter.
 
 - [ ] Choose a license intentionally.
 - [ ] Run `python3 scripts/scan_sensitive.py .`.
+- [ ] Run `python3 scripts/release_audit.py`.
+- [ ] Review `PROVENANCE_AND_IP.md` for any Obsidian, SEO, AEO, GEO, course, or
+      borrowed-framework material.
 - [ ] Review `.sensitive-terms` locally if this kit touched private work.
 - [ ] Confirm `.env` and provider credentials are not present.
 - [ ] Confirm `content/inbox/` contains no private raw material.
@@ -19,6 +22,8 @@ template repo, shared zip, Codex skill pack, or Claude Code starter.
 - [ ] Confirm `REPURPOSING_PIPELINE.md` and
       `templates/video-repurpose-render-spec.md` are included if sharing the
       video repurposing skill bundle.
+- [ ] Confirm no paid-course, private-community, client, or copied framework
+      language is being relicensed under MIT.
 
 ## GitHub Repo Setup
 
