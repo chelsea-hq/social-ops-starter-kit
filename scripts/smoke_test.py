@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import glob
 import shutil
 import subprocess
 import sys
@@ -38,7 +37,7 @@ def main() -> int:
         dest.mkdir()
         export_repo(root, dest)
 
-        script_files = sorted(glob.glob("scripts/*.py", root_dir=dest))
+        script_files = sorted(path.relative_to(dest).as_posix() for path in (dest / "scripts").glob("*.py"))
         run([sys.executable, "-m", "py_compile", *script_files], dest)
         run([sys.executable, "scripts/doctor.py"], dest)
         run([sys.executable, "scripts/run_demo.py"], dest)
