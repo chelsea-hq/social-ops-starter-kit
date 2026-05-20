@@ -21,3 +21,4 @@ Recommended workflow:
 - `resource-funnel-campaign.md`
 - `provider-readiness.md`
 - `drive-export-manifest.md`
+- `video-repurpose-render-spec.md`

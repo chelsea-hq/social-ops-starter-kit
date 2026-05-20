@@ -91,5 +91,7 @@ with visible approval steps will.
 
 1. Human reviews the draft.
 2. If approved, move final copy into `content/approved/`.
-3. If Drive delivery is needed, create a manifest from
+3. For finished video assets, review
+   `content/drafts/sample-harbor-desk-studio-render-spec.md`.
+4. If Drive delivery is needed, create a manifest from
    `templates/drive-export-manifest.md`.

@@ -138,6 +138,9 @@ content/
 - Remotion: programmable video templates and animation.
 - Hyperframes: optional motion/video automation, branded overlays, lower
   thirds, captions, and richer agent-assisted video edits.
+
+For the complete video repurposing lane, use `REPURPOSING_PIPELINE.md` plus
+`templates/video-repurpose-render-spec.md`.
 - HTML graphics: carousels, thumbnails, PDFs, infographics, approval previews.
 
 ## Integration Lanes

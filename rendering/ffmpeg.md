@@ -7,9 +7,10 @@ Use ffmpeg for deterministic video operations.
 - Source video: MP4, MOV, MKV, or downloaded YouTube file
 - Transcript: SRT, VTT, JSON, or text
 - `clips.json`: chosen timestamps
-- Optional intro/outro videos
-- Optional logo watermark
-- Optional caption style from `brand/design.md`
+- Render spec: `templates/video-repurpose-render-spec.md`
+- Optional intro/outro videos from the active brand assets
+- Optional logo watermark from the active brand assets
+- Optional caption style from `brand/design.md` or the active brand design file
 
 ## Clip Cut Pattern
 
@@ -42,10 +43,34 @@ Common outputs:
 - `4x5` for LinkedIn/Instagram feed
 - `16x9` for YouTube and landscape previews
 
+## Finished Clip Chain
+
+Use this chain when producing review-ready or approved clips:
+
+```text
+source video
+-> raw timestamp cut
+-> caption/subtitle sidecar
+-> crop/resize per platform
+-> intro/outro stitch if approved
+-> logo watermark if approved
+-> lower third or title card if approved
+-> formatted export
+-> content/review/
+```
+
+Keep these folders separate:
+
+```text
+content/renders/<source>/raw/
+content/renders/<source>/formatted/
+content/renders/<source>/thumbnails/
+content/renders/<source>/captions/
+```
+
 ## Safety
 
 - Validate timestamps.
 - Escape shell paths.
 - Keep raw clips separate from formatted exports.
 - Never overwrite approved outputs unless explicitly requested.
-

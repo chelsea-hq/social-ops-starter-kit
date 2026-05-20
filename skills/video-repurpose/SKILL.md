@@ -16,6 +16,7 @@ local MP4/MOV/audio files.
 - `brand/design.md`
 - `brand/voice-guide.md`
 - Target platforms
+- Intro/outro/logo/caption requirements from the active brand
 
 ## Flow
 
@@ -23,16 +24,26 @@ local MP4/MOV/audio files.
 2. Create transcript if needed.
 3. Pick clip candidates with timestamps.
 4. Write `clips.json`.
-5. Cut raw clips with ffmpeg.
-6. Generate captions and title cards.
-7. Render formatted outputs with ffmpeg or Remotion.
-8. Build the approval gallery.
-9. Export only approved assets.
+5. Create a render spec from `templates/video-repurpose-render-spec.md`.
+6. Confirm intro, outro, logo watermark, captions, lower thirds, aspect ratios,
+   b-roll, thumbnails, and export naming.
+7. Cut raw clips with ffmpeg.
+8. Generate captions, title cards, and platform copy.
+9. Render formatted outputs with ffmpeg, Remotion, Hyperframes-compatible
+   motion, or HTML graphics.
+10. Build the approval gallery.
+11. Move only approved assets to `content/approved/`.
+12. If needed, create a Drive export manifest before upload.
 
 ## Output Files
 
+- `content/sources/<source>.md`
 - `content/drafts/<source>/clips.json`
 - `content/drafts/<source>/captions.json`
+- `content/drafts/<source>/render-spec.md`
+- `content/renders/<source>/raw/`
+- `content/renders/<source>/formatted/`
 - `content/renders/<source>/`
 - `content/review/index.html`
 
+Read `REPURPOSING_PIPELINE.md` before building a full finished-asset packet.

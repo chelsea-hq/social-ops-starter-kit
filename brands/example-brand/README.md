@@ -17,7 +17,9 @@ using real client material.
 1. Read `design.md`, `brand-profile.md`, and `voice-guide.md`.
 2. Open `content/briefs/sample-harbor-desk-studio-campaign.md`.
 3. Review `content/drafts/sample-harbor-desk-studio-content-pack.md`.
-4. Pretend the draft is approved and create a Drive export manifest from
+4. Review `content/drafts/sample-harbor-desk-studio-render-spec.md` to see where
+   intro, outro, captions, logo, lower thirds, and export formats are decided.
+5. Pretend the draft is approved and create a Drive export manifest from
    `templates/drive-export-manifest.md`.
 
 Do not copy this brand as proof. It is only a safe sample.

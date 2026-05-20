@@ -61,4 +61,39 @@ For a compact first share:
 - `provider-readiness-auditor`
 - `integration-operator`
 
-Then add video/rendering skills only when the user actually needs those lanes.
+## Video Repurposing Skill Bundle
+
+Use this bundle when the user wants the full repurposing pipeline with source
+intake, clip selection, intros, outros, captions, logo watermarking, lower
+thirds, formatted exports, approval, and Drive delivery:
+
+- `repurpose-longform`
+- `video-repurpose`
+- `video-reference-analyst`
+- `broll-planner`
+- `ffmpeg-operator`
+- `remotion-renderer`
+- `motion-producer`
+- `html-graphics-renderer`
+- `approval-gallery-builder`
+- `provider-readiness-auditor`
+- `integration-operator`
+
+Include these supporting files with that bundle:
+
+- `REPURPOSING_PIPELINE.md`
+- `rendering/README.md`
+- `rendering/ffmpeg.md`
+- `rendering/remotion.md`
+- `rendering/hyperframes.md`
+- `rendering/html-graphics.md`
+- `integrations/hyperframes/README.md`
+- `templates/longform-repurpose-plan.md`
+- `templates/video-repurpose-render-spec.md`
+- `templates/drive-export-manifest.md`
+- `patterns/video-repurpose.md`
+- `patterns/video-production-quality.md`
+- `patterns/provider-routing.md`
+
+Hyperframes is part of this video bundle as the richer motion/video lane. It
+stays optional and approval-gated because it can involve paid provider actions.

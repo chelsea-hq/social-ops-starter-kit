@@ -150,6 +150,20 @@ The kit can start with almost nothing, but better inputs create better outputs.
 - Comment/DM language
 - Analytics exports
 
+### Needed For Finished Video Repurposing
+
+- Logo or watermark file
+- Intro and outro videos, or a clear note that they should be skipped
+- Caption style
+- Lower-third style
+- Preferred aspect ratios
+- Thumbnail/title-card style
+- B-roll or screenshot policy
+- Delivery destination, such as local approval folder or Google Drive
+
+Use `REPURPOSING_PIPELINE.md` and
+`templates/video-repurpose-render-spec.md` before producing finished clips.
+
 ## If They Do Not Have Brand Assets
 
 Start with a "minimum viable brand kit" instead of blocking.

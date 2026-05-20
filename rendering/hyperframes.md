@@ -8,6 +8,7 @@ ffmpeg cuts or a fixed Remotion template.
 - AI-video-editing pipeline experiments.
 - Branded overlays and lower thirds.
 - Caption-heavy educational clips.
+- Repurposed longform clips that need more than deterministic ffmpeg formatting.
 - Keyword-to-resource-page videos.
 - Lead magnet walkthroughs.
 - Social videos attached to ManyChat/GHL funnel packages.
@@ -18,8 +19,17 @@ ffmpeg cuts or a fixed Remotion template.
 - Campaign packet.
 - Source video, transcript, or keyword.
 - Motion brief.
+- Render spec from `templates/video-repurpose-render-spec.md` when repurposing
+  longform source.
 - Asset destinations.
 - Approval owner.
+
+## Repurposing Role
+
+Hyperframes is included as the richer motion/video lane in the repurposing
+pipeline. Use it when the deliverable needs branded motion systems, animated
+captions, lower thirds, visual inserts, or campaign videos that would be awkward
+as a simple ffmpeg command.
 
 ## Env Vars
 

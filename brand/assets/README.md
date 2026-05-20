@@ -36,3 +36,15 @@ assets/
 Do not block onboarding. Note what is missing in `brand/design.md` and use a
 provisional design direction until the real assets are available.
 
+## Finished Video Repurposing Assets
+
+For intro/outro/caption/logo workflows, collect or explicitly mark missing:
+
+- logo watermark file,
+- intro video,
+- outro video,
+- lower-third reference,
+- caption/subtitle style,
+- thumbnail/title-card reference,
+- b-roll,
+- screenshots or product visuals.

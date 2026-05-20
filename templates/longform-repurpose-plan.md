@@ -33,6 +33,19 @@ approval_status: draft
 | --- | --- | --- | --- |
 | | | | |
 
+## Finished Asset Requirements
+
+- Intro: yes / no / unknown
+- Outro: yes / no / unknown
+- Logo watermark: yes / no / unknown
+- Captions: sidecar / burned-in / both / unknown
+- Lower thirds: yes / no / unknown
+- Title cards or thumbnails: yes / no / unknown
+- Aspect ratios: 9:16 / 4:5 / 1:1 / 16:9
+- Production lane: ffmpeg / Remotion / Hyperframes-compatible / HTML graphics
+- Render spec path:
+- Drive export manifest needed: yes / no
+
 ## Approval Notes
 
 - Must approve:

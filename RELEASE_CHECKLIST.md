@@ -16,6 +16,9 @@ template repo, shared zip, Codex skill pack, or Claude Code starter.
 - [ ] Confirm `brands/example-brand/` is the only filled public sample brand.
 - [ ] Confirm integration docs are dry-run first.
 - [ ] Confirm the Google Drive process requires approval before upload.
+- [ ] Confirm `REPURPOSING_PIPELINE.md` and
+      `templates/video-repurpose-render-spec.md` are included if sharing the
+      video repurposing skill bundle.
 
 ## GitHub Repo Setup
 

@@ -107,6 +107,17 @@ brand:
 - Thumbnail/title relationship: thumbnail should promise one concrete outcome
 - Carousel slide structure: hook, problem, process, example, CTA
 
+## Repurposing Video Rules
+
+- Intro video: missing, skip unless supplied
+- Outro video: missing, use simple CTA card instead
+- Logo watermark: use `assets/logos/logo-primary.svg` only on light backgrounds
+- Caption style: white text, primary highlight, subtle dark shadow
+- Lower third: white panel, primary name text, muted role label
+- Safe zones: keep captions above bottom platform UI
+- Preferred exports: 9:16 for Reels/TikTok/Shorts, 4:5 for LinkedIn feed,
+  16:9 for YouTube previews
+
 ## Platform Notes
 
 - LinkedIn carousel: practical checklist or teardown

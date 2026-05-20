@@ -11,9 +11,11 @@ head footage.
 4. Identify candidate moments by timecode.
 5. Write clip theses before editing.
 6. Create edit decision lists for ffmpeg or Remotion.
-7. Render draft clips.
-8. Build an approval gallery.
-9. Export only approved clips.
+7. Create a render spec for intro, outro, captions, logo, lower thirds, aspect
+   ratios, b-roll, thumbnails, and export naming.
+8. Render draft clips.
+9. Build an approval gallery.
+10. Export only approved clips.
 
 ## Clip Selection
 
@@ -33,5 +35,7 @@ inside jokes the audience will not understand.
 - Use ffmpeg for straightforward cuts, crops, captions, and format changes.
 - Use Remotion when the clip needs reusable templates, motion graphics, data,
   or dynamic brand layouts.
+- Use Hyperframes-compatible motion when the clip needs richer agent-assisted
+  editing, animated caption systems, lower thirds, or campaign video treatment.
 - Use HTML/Playwright for static graphics, carousels, thumbnails, and approval
   previews.

@@ -27,6 +27,8 @@ This starter kit includes a complete, approval-first content operating system.
 ## Content System
 
 - `CONTENT_OS.md`: full operating loop.
+- `REPURPOSING_PIPELINE.md`: full longform/video repurposing workflow,
+  including intro, outro, captions, logo, lower thirds, approval, and delivery.
 - `content/`: pipeline folders from inbox to measured.
 - `content/by-type/`: newsletters, blogs, carousels, social graphics, short
   video, longform video, podcasts, emails, lead magnets, landing pages, ads,
@@ -36,6 +38,8 @@ This starter kit includes a complete, approval-first content operating system.
 - `templates/`: reusable starting points for common assets.
 - `templates/drive-export-manifest.md`: approved-asset delivery plan for Google
   Drive handoffs.
+- `templates/video-repurpose-render-spec.md`: render spec for intros, outros,
+  captions, logos, lower thirds, b-roll, export formats, and QA.
 
 ## Skills
 

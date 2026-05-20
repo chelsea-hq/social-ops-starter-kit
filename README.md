@@ -13,7 +13,7 @@ structured content packs:
 3. Campaign brief
 4. Platform-native drafts
 5. Repurposed clips, graphics, and scripts
-6. ffmpeg / Remotion / HTML renders
+6. ffmpeg / Remotion / Hyperframes / HTML renders
 7. SEO/AEO reuse
 8. Approval gallery
 9. Export-ready assets
@@ -53,7 +53,7 @@ content/      Intake and pipeline folders
 obsidian/     Vault-ready note templates
 playbooks/    Repeatable operating workflows
 patterns/     Sanitized operating patterns
-rendering/    ffmpeg, Remotion, and HTML graphics lanes
+rendering/    ffmpeg, Remotion, Hyperframes, and HTML graphics lanes
 skills/       Portable agent skills
 templates/    Copy-forward asset templates
 integrations/ Optional dry-run adapters
@@ -93,6 +93,10 @@ This kit includes the operating lanes for:
   Gemini, ElevenLabs, Deepgram, AssemblyAI, OpenAI, Anthropic, OpenRouter, n8n,
   Make, Zapier, and custom webhooks,
 - optional referral/resource links in `integrations/referral-links.md`.
+
+For the full longform/video repurposing lane, including intro, outro, captions,
+logo watermark, lower thirds, render specs, approval, and Drive delivery, see
+`REPURPOSING_PIPELINE.md`.
 
 ## Guardrails
 
