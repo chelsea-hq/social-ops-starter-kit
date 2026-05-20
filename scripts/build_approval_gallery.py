@@ -21,7 +21,7 @@ import json
 from pathlib import Path
 
 
-MEDIA_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".mp4", ".mov", ".webm"}
+MEDIA_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".mp4", ".mov", ".webm"}
 
 
 def load_assets(review_dir: Path) -> list[dict]:
@@ -335,4 +335,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

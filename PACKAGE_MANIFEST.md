@@ -15,6 +15,8 @@ This starter kit includes a complete, approval-first content operating system.
 - `SKILL_PACK.md`: Codex and Claude skill-pack usage notes.
 - `CONTRIBUTING.md`: safety-first contribution rules.
 - `LICENSE.md`: license decision placeholder before public release.
+- `docs/DEMO.md`: zero-key demo walkthrough.
+- `docs/screenshots/README.md`: suggested screenshots and GIFs for GitHub.
 
 ## Brand Memory
 
@@ -124,5 +126,8 @@ All integrations are dry-run by default.
 - `.sensitive-terms.example`: local private-term scan setup.
 - `scripts/scan_sensitive.py`: likely secret and private-term scanner.
 - `scripts/build_approval_gallery.py`: local HTML approval gallery generator.
+- `scripts/doctor.py`: local readiness and provider configuration check.
+- `scripts/create_brand.py`: multi-brand workspace scaffolder.
+- `scripts/run_demo.py`: zero-key fictional demo gallery generator.
 - `scripts/package_starter_kit.sh`: zip builder that runs the sensitive scan
   and, once git is initialized, archives committed files only.

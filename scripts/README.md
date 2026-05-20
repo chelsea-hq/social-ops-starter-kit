@@ -3,20 +3,18 @@
 This starter kit is dry-run first. Scripts should write files, not mutate live
 systems, unless explicitly configured and approved.
 
-## Planned Commands
+## Working Commands
 
 ```text
-create-brand
+doctor.py
+  Check repo readiness, active brand files, dry-run setting, provider groups,
+  and sensitive scan status.
+
+create_brand.py
   Create starter files under brand/.
 
-ingest-note
-  Convert a raw note/transcript into content/briefs/.
-
-build-content-pack
-  Generate platform-native drafts from a brief.
-
-build-approval-packet
-  Move a draft package into content/review/.
+run_demo.py
+  Generate a zero-key demo approval gallery from fictional assets.
 
 build_approval_gallery.py
   Generate content/review/index.html from content/review/assets.json or
@@ -26,11 +24,31 @@ scan_sensitive.py
   Scan the kit for likely secrets and configured private terms before sharing.
 
 package_starter_kit.sh
-  Run the sensitive scan and create a zip while excluding private/raw/generated
-  files.
+  Run the sensitive scan and create a zip from committed files when git exists.
+```
+
+## Planned Commands
+
+```text
+ingest-note
+  Convert a raw note/transcript into content/briefs/.
+
+build-content-pack
+  Generate platform-native drafts from a brief.
+
+build-approval-packet
+  Move a draft package into content/review/.
 
 export-approved
   Export content/approved/ as Markdown, CSV, or JSON.
+```
+
+## First Local Test
+
+```bash
+python3 scripts/doctor.py
+python3 scripts/run_demo.py
+open content/review/index.html
 ```
 
 ## Script Rules

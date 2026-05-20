@@ -1,6 +1,8 @@
 # Social Ops Starter Kit
 
-Status: draft starter template
+Status: MIT licensed starter template
+
+`MIT` · `dry-run first` · `zero-key demo` · `agent-ready` · `video repurposing` · `Drive handoff`
 
 This is a friend-safe starter kit for running an approval-first content
 operating system with Claude Code, Codex, Cursor, or another agent.
@@ -21,6 +23,43 @@ structured content packs:
 
 No live posting, DMs, emails, GHL updates, Drive writes, or scheduler actions
 are enabled by default. Version 1 is dry-run only.
+
+## Try It In 90 Seconds
+
+No API keys required.
+
+```bash
+python3 scripts/doctor.py
+python3 scripts/run_demo.py
+open content/review/index.html
+```
+
+The demo creates a local approval gallery from fictional assets. Nothing is
+posted, uploaded, emailed, or sent anywhere.
+
+## What This Does
+
+```mermaid
+flowchart LR
+  A["content/inbox<br/>raw ideas, notes, transcripts"] --> B["content/briefs<br/>campaign brief"]
+  B --> C["content/drafts<br/>platform-native drafts"]
+  C --> D["content/renders<br/>clips, graphics, PDFs"]
+  D --> E["content/review<br/>approval packet"]
+  E --> F["content/approved<br/>human-approved assets"]
+  F --> G["Drive / scheduler / CRM<br/>dry-run until approved"]
+  F --> H["content/measured<br/>performance notes"]
+```
+
+## Why It Is Useful
+
+- Keeps brand memory in files instead of lost in chat history.
+- Turns messy source material into reviewable content packets.
+- Makes video repurposing repeatable with explicit intro, outro, captions, logo,
+  lower-third, aspect-ratio, and QA decisions.
+- Gives agents clear approval gates before anything goes live.
+- Lets teams add Google Drive, GHL, ManyChat, Hyperframes, or other providers
+  later without committing keys.
+- Ships with a fictional brand so people can test the system safely.
 
 ## How To Use
 
@@ -43,6 +82,98 @@ For a complete inventory, see [PACKAGE_MANIFEST.md](PACKAGE_MANIFEST.md).
 11. Run `python3 scripts/scan_sensitive.py .` before sharing or packaging.
 12. Export manually or use a dry-run adapter, such as the Google Drive process in
     `integrations/drive/README.md`.
+
+<details>
+<summary>Configure A Real Brand</summary>
+
+Create a brand workspace:
+
+```bash
+python3 scripts/create_brand.py "Acme Studio" \
+  --slug acme-studio \
+  --offer "We help expert teams turn source material into approved weekly content." \
+  --audience "founder-led service teams" \
+  --review-owner "Your Name" \
+  --write-env
+```
+
+Then fill:
+
+- `brands/acme-studio/design.md`
+- `brands/acme-studio/brand-profile.md`
+- `brands/acme-studio/voice-guide.md`
+- `brands/acme-studio/offers.md`
+- `brands/acme-studio/audience.md`
+- `brands/acme-studio/examples.md`
+
+Run:
+
+```bash
+python3 scripts/doctor.py --brand acme-studio
+```
+
+</details>
+
+<details>
+<summary>Run The Fictional Demo Brand</summary>
+
+The sample brand lives at `brands/example-brand/`.
+
+Useful files:
+
+- `content/briefs/sample-harbor-desk-studio-campaign.md`
+- `content/drafts/sample-harbor-desk-studio-content-pack.md`
+- `content/drafts/sample-harbor-desk-studio-render-spec.md`
+
+Generate the local approval gallery:
+
+```bash
+python3 scripts/run_demo.py
+open content/review/index.html
+```
+
+</details>
+
+<details>
+<summary>Video Repurposing Pipeline</summary>
+
+Use `REPURPOSING_PIPELINE.md` for the full longform-to-finished-assets lane.
+
+Use `templates/video-repurpose-render-spec.md` to make these decisions explicit:
+
+- intro,
+- outro,
+- logo watermark,
+- captions/subtitles,
+- lower thirds,
+- b-roll,
+- thumbnails/title cards,
+- aspect ratios,
+- audio,
+- output folders,
+- approval status,
+- optional Google Drive delivery.
+
+Hyperframes is included as the richer motion/video lane when ffmpeg or a fixed
+Remotion template is not enough.
+
+</details>
+
+<details>
+<summary>Google Drive Finished-Assets Handoff</summary>
+
+Use `integrations/drive/README.md` when approved assets should land in a Drive
+folder.
+
+The safe pattern is:
+
+1. Move final files into `content/approved/<campaign>/`.
+2. Create a manifest from `templates/drive-export-manifest.md`.
+3. Confirm folder ID, file names, replacement rules, and link permissions.
+4. Get explicit human approval.
+5. Upload manually or through a dry-run-tested adapter.
+
+</details>
 
 ## Folder Map
 
@@ -112,3 +243,8 @@ logo watermark, lower thirds, render specs, approval, and Drive delivery, see
 For a fictional filled-in brand, see `brands/example-brand/`. Use it to test the
 onboarding flow, campaign brief, review packet, and Drive export manifest without
 touching real client material.
+
+## More Demo Notes
+
+See `docs/DEMO.md` for a guided walkthrough and `docs/screenshots/README.md` for
+the screenshots or GIFs that make this README feel more tangible on GitHub.

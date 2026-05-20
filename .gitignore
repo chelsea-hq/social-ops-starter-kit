@@ -48,6 +48,7 @@ content/renders/**
 !content/renders/.gitkeep
 content/review/index.html
 content/review/state.json
+content/review/assets.json
 content/review/assets/**
 !content/review/assets/
 !content/review/assets/.gitkeep
