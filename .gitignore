@@ -1,0 +1,63 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.sensitive-terms
+.secrets/
+secrets/
+*.pem
+*.key
+*.p8
+*.p12
+*.crt
+id_rsa
+id_dsa
+*_rsa
+*_dsa
+credentials*.json
+*credentials*.json
+*service-account*.json
+service-account*.json
+oauth*.json
+token*.json
+cookies*.txt
+
+# Dependencies and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+dist/
+build/
+.next/
+out/
+
+# Private/raw brand material. Keep placeholders and READMEs committed.
+brand/assets/raw-private/
+brands/*/assets/raw-private/
+content/inbox/**
+!content/inbox/
+!content/inbox/.gitkeep
+!content/inbox/*/
+!content/inbox/**/*.gitkeep
+
+# Generated review/render output
+content/renders/**
+!content/renders/
+!content/renders/.gitkeep
+content/review/index.html
+content/review/state.json
+content/review/assets/**
+!content/review/assets/
+!content/review/assets/.gitkeep
+
+# Large generated media
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.wav
+*.mp3
+*.aiff
+*.zip

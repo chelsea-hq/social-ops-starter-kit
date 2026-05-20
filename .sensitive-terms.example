@@ -1,0 +1,6 @@
+# Copy this file to .sensitive-terms locally before sharing a customized kit.
+# Put one private client, company, person, project, account, or codename per line.
+# .sensitive-terms is ignored by git.
+Internal Project Name
+Client Company Name
+Private Founder Name

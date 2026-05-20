@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-labelledby="title desc">
+  <title id="title">Harbor Desk Studio sample logo</title>
+  <desc id="desc">Fictional sample wordmark for the starter kit.</desc>
+  <rect width="360" height="96" fill="#F7F5EF"/>
+  <rect x="18" y="18" width="60" height="60" rx="8" fill="#1F6F8B"/>
+  <path d="M34 32h7v13h14V32h7v32h-7V51H41v13h-7V32z" fill="#FFFFFF"/>
+  <path d="M96 34h22c7 0 12 4 12 10 0 4-2 7-6 9 5 2 8 6 8 12 0 7-5 12-14 12H96V34zm20 17c4 0 7-2 7-6s-3-6-7-6h-13v12h13zm2 21c5 0 8-3 8-7 0-5-3-7-8-7h-15v14h15z" fill="#1D252C"/>
+  <text x="148" y="52" fill="#1D252C" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Harbor Desk</text>
+  <text x="149" y="73" fill="#68727D" font-family="Source Sans 3, Arial, sans-serif" font-size="15">Studio</text>
+</svg>

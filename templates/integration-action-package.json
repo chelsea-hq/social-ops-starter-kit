@@ -1,0 +1,31 @@
+{
+  "brand": "",
+  "campaign": "",
+  "dry_run": true,
+  "approval_status": "draft",
+  "actions": [
+    {
+      "type": "scheduler_post",
+      "platform": "",
+      "asset_id": "",
+      "copy_path": "",
+      "media_path": "",
+      "scheduled_for": "",
+      "requires_human_approval": true
+    },
+    {
+      "type": "crm_tag",
+      "provider": "ghl",
+      "contact_filter": "",
+      "tag": "",
+      "requires_human_approval": true
+    },
+    {
+      "type": "comment_keyword",
+      "provider": "manychat",
+      "keyword": "",
+      "reply": "",
+      "requires_human_approval": true
+    }
+  ]
+}
