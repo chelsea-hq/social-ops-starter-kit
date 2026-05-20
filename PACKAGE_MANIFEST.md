@@ -16,8 +16,12 @@ This starter kit includes a complete, approval-first content operating system.
 - `CONTRIBUTING.md`: safety-first contribution rules.
 - `LICENSE.md`: license decision placeholder before public release.
 - `PROVENANCE_AND_IP.md`: public-release and borrowed-framework safety rules.
+- `Makefile`: one-command local checks, demo, audit, smoke test, and package.
 - `docs/DEMO.md`: zero-key demo walkthrough.
+- `docs/FRIEND_SETUP.md`: clone-to-configured setup path.
+- `docs/TROUBLESHOOTING.md`: common setup and provider issues.
 - `docs/screenshots/README.md`: suggested screenshots and GIFs for GitHub.
+- `.github/workflows/ci.yml`: GitHub Actions smoke checks.
 
 ## Brand Memory
 
@@ -132,5 +136,6 @@ All integrations are dry-run by default.
   packaging risks.
 - `scripts/create_brand.py`: multi-brand workspace scaffolder.
 - `scripts/run_demo.py`: zero-key fictional demo gallery generator.
+- `scripts/smoke_test.py`: clean-clone friend-path smoke test.
 - `scripts/package_starter_kit.sh`: zip builder that runs the sensitive scan
   and, once git is initialized, archives committed files only.

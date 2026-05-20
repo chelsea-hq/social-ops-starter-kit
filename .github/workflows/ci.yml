@@ -1,0 +1,26 @@
+name: Starter Kit Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run checks
+        run: |
+          python3 -m py_compile scripts/*.py
+          python3 scripts/doctor.py
+          python3 scripts/run_demo.py
+          python3 scripts/release_audit.py
+          python3 scripts/scan_sensitive.py .
+          python3 scripts/smoke_test.py

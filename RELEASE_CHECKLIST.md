@@ -8,6 +8,7 @@ template repo, shared zip, Codex skill pack, or Claude Code starter.
 - [ ] Choose a license intentionally.
 - [ ] Run `python3 scripts/scan_sensitive.py .`.
 - [ ] Run `python3 scripts/release_audit.py`.
+- [ ] Run `python3 scripts/smoke_test.py`.
 - [ ] Review `PROVENANCE_AND_IP.md` for any Obsidian, SEO, AEO, GEO, course, or
       borrowed-framework material.
 - [ ] Review `.sensitive-terms` locally if this kit touched private work.

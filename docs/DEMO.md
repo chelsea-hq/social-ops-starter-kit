@@ -8,6 +8,12 @@ This walkthrough proves the starter kit works without API keys.
 python3 scripts/doctor.py
 ```
 
+Or:
+
+```bash
+make doctor
+```
+
 Expected result:
 
 - required folders are present,
@@ -22,6 +28,12 @@ Warnings are fine on a fresh clone because `.env` may not exist yet.
 ```bash
 python3 scripts/run_demo.py
 open content/review/index.html
+```
+
+Or:
+
+```bash
+make demo
 ```
 
 Try the buttons:

@@ -34,6 +34,13 @@ python3 scripts/run_demo.py
 open content/review/index.html
 ```
 
+Or, if you use `make`:
+
+```bash
+make check
+make demo
+```
+
 The demo creates a local approval gallery from fictional assets. Nothing is
 posted, uploaded, emailed, or sent anywhere.
 
@@ -42,6 +49,9 @@ Before publishing a customized version:
 ```bash
 python3 scripts/release_audit.py
 ```
+
+For a friend-facing walkthrough, see `docs/FRIEND_SETUP.md`. For common issues,
+see `docs/TROUBLESHOOTING.md`.
 
 ## What This Does
 
@@ -257,3 +267,13 @@ touching real client material.
 
 See `docs/DEMO.md` for a guided walkthrough and `docs/screenshots/README.md` for
 the screenshots or GIFs that make this README feel more tangible on GitHub.
+
+## Local Commands
+
+```bash
+make doctor   # readiness check
+make demo     # generate fictional approval gallery
+make audit    # public-release audit
+make smoke    # clean-clone smoke test
+make package  # committed-file zip
+```

@@ -16,6 +16,9 @@ create_brand.py
 run_demo.py
   Generate a zero-key demo approval gallery from fictional assets.
 
+smoke_test.py
+  Export the committed repo to a temporary folder and run the friend path.
+
 build_approval_gallery.py
   Generate content/review/index.html from content/review/assets.json or
   content/review/assets/.
@@ -53,6 +56,14 @@ export-approved
 python3 scripts/doctor.py
 python3 scripts/run_demo.py
 open content/review/index.html
+```
+
+Or:
+
+```bash
+make check
+make demo
+make smoke
 ```
 
 ## Before Public Release
