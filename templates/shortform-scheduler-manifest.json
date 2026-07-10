@@ -1,0 +1,18 @@
+{
+  "brand": "",
+  "source_id": "",
+  "dry_run": true,
+  "approval_status": "draft",
+  "rule": "Only approved assets under content/approved/ are eligible for live scheduling.",
+  "platforms": ["TikTok", "Instagram Reels", "YouTube Shorts"],
+  "clips": [
+    {
+      "clip_id": "clip-01",
+      "asset_path": "content/approved/<source>/clip-01.mp4",
+      "caption": "",
+      "cta": "",
+      "scheduled_time": "",
+      "status": "draft"
+    }
+  ]
+}

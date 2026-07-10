@@ -11,9 +11,20 @@ Every integration must support:
 - structured logs,
 - safe no-op when credentials are missing.
 
+## External Skills
+
+- `external-skills/`: optional companion skill libraries, including a safe
+  local-install path for Corey Haines' Marketing Skills and the context export
+  bridge they can use without vendoring external prompt files.
+- `youtube-shortform/`: owner-approved YouTube/longform-to-shortform packages,
+  captions, render specs, and dry-run scheduler manifests.
+
 ## Planned Adapters
 
 - `byok/`: onboarding map for provider keys and what each key unlocks.
+- `external-skills/`: local-only companion skill installs and context exports.
+- `youtube-shortform/`: source-rights, clip selection, captions, and scheduler
+  manifest workflow for TikTok/Reels/Shorts packages.
 - `hyperframes/`: optional motion/video automation and funnel asset layer.
 - `apify/`: public-data actors, creator/social intelligence, and dataset imports.
 - `kie-ai/`: approved paid media generation for images, video, b-roll, and creative variants.

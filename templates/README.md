@@ -14,6 +14,13 @@ Recommended workflow:
 
 ## Added Production Templates
 
+- `marketing-context.md`
+- `ai-visibility-audit.md`
+- `post-scorecard.md`
+- `content-matrix.md`
+- `youtube-source-record.md`
+- `viral-moment-clip-plan.md`
+- `shortform-scheduler-manifest.json`
 - `creative-intake.md`
 - `video-reference-analysis.md`
 - `broll-plan.md`

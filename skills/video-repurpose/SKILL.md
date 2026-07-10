@@ -20,7 +20,8 @@ local MP4/MOV/audio files.
 
 ## Flow
 
-1. Normalize the source into `content/sources/`.
+1. Normalize the source into `content/sources/`. For YouTube/shortform packages,
+   start with `scripts/create_shortform_package.py`.
 2. Create transcript if needed.
 3. Pick clip candidates with timestamps.
 4. Write `clips.json`.
@@ -33,7 +34,8 @@ local MP4/MOV/audio files.
    motion, or HTML graphics.
 10. Build the approval gallery.
 11. Move only approved assets to `content/approved/`.
-12. If needed, create a Drive export manifest before upload.
+12. If needed, create a Drive export manifest or scheduler manifest before
+    upload/scheduling approval.
 
 ## Output Files
 
@@ -41,6 +43,7 @@ local MP4/MOV/audio files.
 - `content/drafts/<source>/clips.json`
 - `content/drafts/<source>/captions.json`
 - `content/drafts/<source>/render-spec.md`
+- `content/scheduled/<source>-scheduler-manifest.json`
 - `content/renders/<source>/raw/`
 - `content/renders/<source>/formatted/`
 - `content/renders/<source>/`

@@ -11,7 +11,19 @@ doctor.py
   and sensitive scan status.
 
 create_brand.py
-  Create starter files under brand/.
+  Create starter files under brands/<slug>/.
+
+onboard.py
+  Run a guided first-brand setup. Creates the brand workspace, marketing
+  context, first-run checklist, starter brief, and local dry-run .env.
+
+export_marketing_context.py
+  Export the active Social Ops brand into `.agents/product-marketing.md` for
+  optional external marketing skills.
+
+create_shortform_package.py
+  Create a dry-run YouTube/longform-to-shortform package with source rights,
+  clip plan, render spec, and scheduler manifest.
 
 run_demo.py
   Generate a zero-key demo approval gallery from fictional assets.
@@ -55,6 +67,9 @@ export-approved
 ```bash
 python3 scripts/doctor.py
 python3 scripts/run_demo.py
+python3 scripts/onboard.py
+python3 scripts/export_marketing_context.py --brand example-brand
+python3 scripts/create_shortform_package.py --brand example-brand --title "Founder Interview" --source-url "https://www.youtube.com/watch?v=example"
 open content/review/index.html
 ```
 

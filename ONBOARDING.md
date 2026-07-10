@@ -6,19 +6,33 @@ same questions every time.
 
 ## Quick Start
 
+Fastest path:
+
+```bash
+python3 scripts/onboard.py
+```
+
+This asks for the basics, creates `brands/<slug>/`, writes
+`marketing-context.md`, creates a first-run checklist, creates a starter brief,
+and keeps the kit in dry-run mode.
+
+Manual path:
+
 1. Fill out `brand/design.md`.
 2. Add the brand assets you already have to `brand/assets/`.
 3. Fill out `brand/brand-profile.md`, `brand/voice-guide.md`, and
    `brand/offers.md`.
 4. Fill out `brand/audience.md` and `brand/examples.md`.
-5. Read `.env.example` and `ENVIRONMENT.md`; decide which optional provider
+5. Fill `templates/marketing-context.md` or copy it into the active brand
+   folder as `marketing-context.md`.
+6. Read `.env.example` and `ENVIRONMENT.md`; decide which optional provider
    keys are needed for this brand.
-6. Drop raw source material into `content/inbox/`.
-7. Ask the agent to create a first campaign brief.
-8. Review the first content pack before any export or publishing.
-9. If approved assets should land in Google Drive, follow
+7. Drop raw source material into `content/inbox/`.
+8. Ask the agent to create a first campaign brief.
+9. Review the first content pack before any export or publishing.
+10. If approved assets should land in Google Drive, follow
    `integrations/drive/README.md` while keeping dry-run enabled.
-10. Before sharing the kit, read `SECURITY_AND_PRIVACY.md` and run
+11. Before sharing the kit, read `SECURITY_AND_PRIVACY.md` and run
    `python3 scripts/scan_sensitive.py .`.
 
 ## The First File: `brand/design.md`

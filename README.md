@@ -15,11 +15,12 @@ structured content packs:
 3. Campaign brief
 4. Platform-native drafts
 5. Repurposed clips, graphics, and scripts
-6. ffmpeg / Remotion / Hyperframes / HTML renders
-7. SEO/AEO reuse
-8. Approval gallery
-9. Export-ready assets
-10. Performance notes
+6. YouTube/longform-to-shortform clip packages
+7. ffmpeg / Remotion / Hyperframes / HTML renders
+8. SEO/AEO reuse
+9. Approval gallery
+10. Export-ready assets
+11. Performance notes
 
 No live posting, DMs, emails, GHL updates, Drive writes, or scheduler actions
 are enabled by default. Version 1 is dry-run only.
@@ -69,20 +70,44 @@ flowchart LR
 ## Why It Is Useful
 
 - Keeps brand memory in files instead of lost in chat history.
+- Adds a reusable marketing context layer so positioning, audience, proof,
+  objections, and customer language travel into every content workflow.
 - Turns messy source material into reviewable content packets.
 - Makes video repurposing repeatable with explicit intro, outro, captions, logo,
   lower-third, aspect-ratio, and QA decisions.
+- Wires a safe YouTube-to-shortform path for finding clip candidates, adding
+  captions, and preparing scheduler manifests without downloading or posting by
+  default.
 - Supports SEO, AEO, and GEO-style answer-first content reuse without bundling
   someone else's branded framework.
 - Gives agents clear approval gates before anything goes live.
 - Lets teams add Google Drive, GHL, ManyChat, Hyperframes, or other providers
   later without committing keys.
+- Can work beside external marketing skill libraries through a local-only
+  `.agents/product-marketing.md` export.
 - Ships with a fictional brand so people can test the system safely.
 
 ## How To Use
 
 Start with [ONBOARDING.md](ONBOARDING.md).
 For a complete inventory, see [PACKAGE_MANIFEST.md](PACKAGE_MANIFEST.md).
+
+Fast path for a real brand:
+
+```bash
+python3 scripts/onboard.py
+```
+
+Or:
+
+```bash
+make onboard \
+  BRAND_NAME="Acme Studio" \
+  BRAND_SLUG="acme-studio" \
+  REVIEW_OWNER="Your Name"
+```
+
+Manual path:
 
 1. Fill out `brand/design.md` first.
 2. Add any logos, colors, fonts, photos, screenshots, and examples to
@@ -93,13 +118,36 @@ For a complete inventory, see [PACKAGE_MANIFEST.md](PACKAGE_MANIFEST.md).
    brand actually needs.
 5. Choose single-brand mode (`brand/`) or multi-brand mode (`brands/<slug>/`).
 6. Drop raw source material into `content/inbox/`.
-7. Ask your agent to create a campaign brief using `playbooks/intake-to-brief.md`.
-8. Ask your agent to generate a content pack with `skills/content-engine/SKILL.md`.
-9. Review the packet in `content/review/`.
-10. Move approved assets to `content/approved/`.
-11. Run `python3 scripts/scan_sensitive.py .` before sharing or packaging.
-12. Export manually or use a dry-run adapter, such as the Google Drive process in
+7. Create a marketing context from `templates/marketing-context.md` when the
+   brand needs clearer positioning, customer language, proof, or channel rules.
+8. Ask your agent to create a campaign brief using `playbooks/intake-to-brief.md`.
+9. Ask your agent to generate a content pack with `skills/content-engine/SKILL.md`.
+10. Score or QA drafts with `templates/post-scorecard.md` and
+    `skills/content-qa/SKILL.md`.
+11. Review the packet in `content/review/`.
+12. Move approved assets to `content/approved/`.
+13. Run `python3 scripts/scan_sensitive.py .` before sharing or packaging.
+14. Export manually or use a dry-run adapter, such as the Google Drive process in
     `integrations/drive/README.md`.
+
+<details>
+<summary>Marketing And AI Visibility Workflows</summary>
+
+Use these original templates to make the starter kit stronger without copying
+external marketing skills:
+
+- `templates/marketing-context.md`
+- `templates/content-matrix.md`
+- `templates/post-scorecard.md`
+- `templates/ai-visibility-audit.md`
+
+For the source-inspiration map and future backlog, see
+`docs/MARKETING_SKILLS_INSPIRATION.md`.
+
+For the optional Corey Haines Marketing Skills bridge, see
+`integrations/external-skills/README.md`.
+
+</details>
 
 <details>
 <summary>Configure A Real Brand</summary>
@@ -123,6 +171,7 @@ Then fill:
 - `brands/acme-studio/offers.md`
 - `brands/acme-studio/audience.md`
 - `brands/acme-studio/examples.md`
+- `brands/acme-studio/marketing-context.md`
 
 Run:
 
@@ -149,6 +198,33 @@ Generate the local approval gallery:
 python3 scripts/run_demo.py
 open content/review/index.html
 ```
+
+</details>
+
+<details>
+<summary>YouTube To Shortform Workflow</summary>
+
+Use this for owner-approved YouTube videos, webinars, podcasts, and interviews
+that should become TikTok, Instagram Reels, and YouTube Shorts packages.
+
+```bash
+python3 scripts/create_shortform_package.py \
+  --brand example-brand \
+  --title "Founder Interview" \
+  --source-url "https://www.youtube.com/watch?v=example" \
+  --clip-count 5
+```
+
+This creates:
+
+- `content/sources/<source>.md`
+- `content/drafts/<source>/clip-plan.md`
+- `content/drafts/<source>/render-spec.md`
+- `content/scheduled/<source>-scheduler-manifest.json`
+
+It does not download video, upload media, schedule posts, or publish anything.
+For the full workflow, see `playbooks/youtube-to-shortform.md` and
+`integrations/youtube-shortform/README.md`.
 
 </details>
 

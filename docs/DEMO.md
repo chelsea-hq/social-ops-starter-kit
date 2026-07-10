@@ -62,6 +62,17 @@ thirds, aspect ratios, and delivery decisions are made.
 
 ## 4. Create A Real Brand Workspace
 
+Guided setup:
+
+```bash
+python3 scripts/onboard.py
+```
+
+This creates the brand folder, marketing context, first-run checklist, starter
+brief, and local dry-run `.env`.
+
+Scripted setup:
+
 ```bash
 python3 scripts/create_brand.py "Acme Studio" \
   --slug acme-studio \

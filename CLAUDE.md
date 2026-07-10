@@ -33,6 +33,8 @@ The human must approve:
 - final visuals,
 - live posts,
 - scheduled posts,
+- YouTube/video downloads,
+- platform media uploads,
 - DMs,
 - email sends,
 - CRM mutations,

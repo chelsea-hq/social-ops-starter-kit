@@ -45,6 +45,15 @@ brands/<brand-slug>/assets/
    Normalize the source into `content/sources/` with source status, private
    exclusions, transcript status, and usage rights.
 
+   For YouTube or longform-to-shortform packages, use:
+
+   ```bash
+   python3 scripts/create_shortform_package.py \
+     --brand <brand-slug> \
+     --title "<source title>" \
+     --source-url "<youtube-or-video-url>"
+   ```
+
 3. Clip selection  
    Identify candidate moments by timecode. Save clip decisions in
    `content/drafts/<source>/clips.json` or a Markdown clip table.
@@ -117,6 +126,7 @@ Every finished repurposing packet should include:
 
 Get explicit approval before:
 
+- downloading or processing third-party videos,
 - using private source footage externally,
 - generating paid media,
 - rendering batches through Hyperframes or another paid provider,

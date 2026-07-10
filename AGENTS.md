@@ -58,7 +58,8 @@ Every content pack should include:
 - Do not include API keys, OAuth files, cookies, or live account IDs.
 - Do not run Apify actors, Kie.ai/Hyperframes media generation, transcription
   batches, stock/media batches, Canva/Gamma/Adobe export jobs, GHL/ManyChat
-  mutations, scheduler posts, or webhooks without approval.
+  mutations, YouTube/video downloads, scheduler posts, platform uploads, or
+  webhooks without approval.
 - Do not activate integrations without a separate approval step.
 - Do not flatten all platforms into identical copy.
 - Do not mix brand assets, proof, voice, or claims across brands.

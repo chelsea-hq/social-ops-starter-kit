@@ -5,8 +5,12 @@ BRAND_SLUG ?= acme-studio
 BRAND_OFFER ?= We help expert teams turn source material into approved weekly content.
 BRAND_AUDIENCE ?= founder-led service teams
 REVIEW_OWNER ?= Brand Owner
+SOURCE_TITLE ?= Founder Interview
+SOURCE_URL ?= https://www.youtube.com/watch?v=example
+SOURCE_SLUG ?= founder-interview
+SHORTFORM_PLATFORMS ?= TikTok, Instagram Reels, YouTube Shorts
 
-.PHONY: doctor demo audit scan pycheck check smoke package clean-demo create-brand
+.PHONY: doctor demo audit scan pycheck check smoke package clean-demo create-brand onboard export-marketing-context shortform-package
 
 doctor:
 	$(PYTHON) scripts/doctor.py
@@ -45,3 +49,24 @@ create-brand:
 		--audience "$(BRAND_AUDIENCE)" \
 		--review-owner "$(REVIEW_OWNER)" \
 		--write-env
+
+onboard:
+	$(PYTHON) scripts/onboard.py \
+		--name "$(BRAND_NAME)" \
+		--slug "$(BRAND_SLUG)" \
+		--offer "$(BRAND_OFFER)" \
+		--audience "$(BRAND_AUDIENCE)" \
+		--review-owner "$(REVIEW_OWNER)" \
+		--no-input \
+		--force
+
+export-marketing-context:
+	$(PYTHON) scripts/export_marketing_context.py --brand "$(BRAND_SLUG)"
+
+shortform-package:
+	$(PYTHON) scripts/create_shortform_package.py \
+		--brand "$(BRAND_SLUG)" \
+		--title "$(SOURCE_TITLE)" \
+		--source-url "$(SOURCE_URL)" \
+		--source-slug "$(SOURCE_SLUG)" \
+		--platforms "$(SHORTFORM_PLATFORMS)"

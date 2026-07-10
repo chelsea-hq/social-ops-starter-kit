@@ -33,6 +33,10 @@ build/
 .next/
 out/
 
+# Local external agent skills and generated context
+.agents/
+.claude/skills/
+
 # Private/raw brand material. Keep placeholders and READMEs committed.
 brand/assets/raw-private/
 brands/*/assets/raw-private/

@@ -33,6 +33,22 @@ anything.
 
 ## 3. Create A Brand
 
+Fastest path:
+
+```bash
+python3 scripts/onboard.py
+```
+
+The wizard creates:
+
+- `brands/<slug>/`
+- `brands/<slug>/marketing-context.md`
+- `brands/<slug>/FIRST_RUN_CHECKLIST.md`
+- `content/briefs/<slug>-starter-campaign.md`
+- a local `.env` with dry-run enabled
+
+Non-interactive path:
+
 ```bash
 make create-brand \
   BRAND_NAME="Acme Studio" \
@@ -51,6 +67,9 @@ Start with:
 ```text
 brands/acme-studio/design.md
 ```
+
+For stronger marketing output, copy `templates/marketing-context.md` into the
+brand folder or into `content/briefs/` and fill it before building campaigns.
 
 ## 4. Add Optional Providers
 

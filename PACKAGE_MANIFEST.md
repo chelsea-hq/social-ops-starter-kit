@@ -20,6 +20,8 @@ This starter kit includes a complete, approval-first content operating system.
 - `docs/DEMO.md`: zero-key demo walkthrough.
 - `docs/FRIEND_SETUP.md`: clone-to-configured setup path.
 - `docs/TROUBLESHOOTING.md`: common setup and provider issues.
+- `docs/MARKETING_SKILLS_INSPIRATION.md`: inspiration map for public marketing,
+  social, video, research, and agent-testing repos.
 - `docs/screenshots/README.md`: suggested screenshots and GIFs for GitHub.
 - `.github/workflows/ci.yml`: GitHub Actions smoke checks.
 
@@ -36,6 +38,8 @@ This starter kit includes a complete, approval-first content operating system.
 - `CONTENT_OS.md`: full operating loop.
 - `REPURPOSING_PIPELINE.md`: full longform/video repurposing workflow,
   including intro, outro, captions, logo, lower thirds, approval, and delivery.
+- `playbooks/youtube-to-shortform.md`: owner-approved YouTube/longform to
+  TikTok, Reels, and Shorts package workflow.
 - `content/`: pipeline folders from inbox to measured.
 - `content/by-type/`: newsletters, blogs, carousels, social graphics, short
   video, longform video, podcasts, emails, lead magnets, landing pages, ads,
@@ -43,6 +47,20 @@ This starter kit includes a complete, approval-first content operating system.
   press/PR, motion graphics, b-roll, resource pages, research briefs, podcast
   outreach, media kits, screen demos, and ManyChat/GHL packages.
 - `templates/`: reusable starting points for common assets.
+- `templates/marketing-context.md`: positioning, audience, proof, objections,
+  customer language, channel rules, and approval context for downstream skills.
+- `templates/content-matrix.md`: pillar-to-idea planning grid for platform-native
+  content ideas.
+- `templates/post-scorecard.md`: readiness review for social posts, scripts,
+  emails, and short-form assets.
+- `templates/ai-visibility-audit.md`: SEO/AEO/GEO and AI-search visibility
+  planning worksheet.
+- `templates/youtube-source-record.md`: source-rights and transcript intake for
+  YouTube/longform repurposing.
+- `templates/viral-moment-clip-plan.md`: clip scoring and caption planning for
+  shortform moment selection.
+- `templates/shortform-scheduler-manifest.json`: dry-run platform scheduling
+  package format.
 - `templates/drive-export-manifest.md`: approved-asset delivery plan for Google
   Drive handoffs.
 - `templates/video-repurpose-render-spec.md`: render spec for intros, outros,
@@ -123,6 +141,10 @@ All integrations are dry-run by default.
 - Resend email path.
 - ManyChat comment keyword path.
 - Optional referral/resource links.
+- Optional external-skill bridge for Corey Haines' Marketing Skills, using local
+  install and generated context instead of bundled prompt files.
+- YouTube/longform-to-shortform workflow for TikTok, Instagram Reels, and
+  YouTube Shorts packages.
 
 ## Safety Checks
 
@@ -135,6 +157,13 @@ All integrations are dry-run by default.
 - `scripts/release_audit.py`: public-release audit for obvious provenance and
   packaging risks.
 - `scripts/create_brand.py`: multi-brand workspace scaffolder.
+- `scripts/onboard.py`: guided first-run setup that creates a brand workspace,
+  marketing context, first-run checklist, starter brief, and local dry-run env.
+- `scripts/export_marketing_context.py`: exports Social Ops brand context to
+  `.agents/product-marketing.md` for optional external marketing skills.
+- `scripts/create_shortform_package.py`: creates a dry-run YouTube/longform
+  shortform package with source record, clip plan, render spec, and scheduler
+  manifest.
 - `scripts/run_demo.py`: zero-key fictional demo gallery generator.
 - `scripts/smoke_test.py`: clean-clone friend-path smoke test.
 - `scripts/package_starter_kit.sh`: zip builder that runs the sensitive scan
