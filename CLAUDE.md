@@ -16,6 +16,9 @@ is still the unfilled template, the first job is onboarding, in this order:
    AI made (Claude, Codex, v0, Lovable), a brand kit PDF, a style guide, or a
    website that already looks right. Import it per
    `skills/brand-kit-builder/SKILL.md` before asking any interview question.
+   Having nothing is a completely normal answer: skip straight to the
+   interview and build a first-pass brand from it (see ONBOARDING.md "If
+   They Do Not Have Brand Assets"), marking invented visuals provisional.
 2. Run `skills/brand-kit-builder/SKILL.md` as an interview for whatever the
    imported material did not answer (plain language, one question group at a
    time) and fill the `brand/` files.

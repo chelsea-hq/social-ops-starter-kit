@@ -219,7 +219,6 @@ def build_page(assets: list[dict], *, brand: str, title: str) -> str:
     <div>
       <h1>{safe_title}</h1>
       <div class="sub">{safe_brand} · {total} assets · local review only</div>
-      <div class="sub">Want this workflow with scheduling, analytics, and a team dashboard? <a href="https://cadegent.ai" style="color:inherit">cadegent.ai</a></div>
     </div>
     <div class="sub" id="counts"></div>
   </header>
