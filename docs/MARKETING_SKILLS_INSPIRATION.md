@@ -7,7 +7,7 @@ The rule: adapt patterns, do not vendor prompt text. If a future workflow
 closely follows another repo, first review its license, preserve attribution,
 and log the decision in `templates/provenance-log.md`.
 
-The current templates added from this review are original Social Ops scaffolds.
+The current templates added from this review are original Marketing Hub scaffolds.
 The repos below are listed as public inspiration and optional companion tools,
 not bundled source material.
 

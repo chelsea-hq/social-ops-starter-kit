@@ -18,7 +18,7 @@ onboard.py
   context, first-run checklist, starter brief, and local dry-run .env.
 
 export_marketing_context.py
-  Export the active Social Ops brand into `.agents/product-marketing.md` for
+  Export the active Marketing Hub brand into `.agents/product-marketing.md` for
   optional external marketing skills.
 
 create_shortform_package.py
@@ -90,7 +90,7 @@ python3 scripts/release_audit.py
 
 ## Script Rules
 
-- Default to `SOCIAL_OPS_DRY_RUN=true`.
+- Default to `MARKETING_HUB_DRY_RUN=true`.
 - Never read secrets from committed files.
 - Never post, email, DM, or update a CRM in version 1.
 - Print exactly what would happen.
@@ -114,4 +114,4 @@ bash scripts/package_starter_kit.sh
 
 If this folder has been initialized as a git repo and has at least one commit,
 the package script archives committed files only. It refuses to package a dirty
-worktree unless `SOCIAL_OPS_ALLOW_DIRTY_PACKAGE=true` is set for a local draft.
+worktree unless `MARKETING_HUB_ALLOW_DIRTY_PACKAGE=true` is set for a local draft.

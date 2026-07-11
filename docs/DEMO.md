@@ -100,4 +100,4 @@ Useful docs:
 - `integrations/byok/README.md`
 - `templates/provider-readiness.md`
 
-Keep `SOCIAL_OPS_DRY_RUN=true` until every live action is explicitly approved.
+Keep `MARKETING_HUB_DRY_RUN=true` until every live action is explicitly approved.

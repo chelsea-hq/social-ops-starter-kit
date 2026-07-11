@@ -1,4 +1,4 @@
-# Social Ops Starter Kit
+# Marketing Hub Kit
 
 Status: MIT licensed starter template
 
@@ -24,6 +24,22 @@ structured content packs:
 
 No live posting, DMs, emails, GHL updates, Drive writes, or scheduler actions
 are enabled by default. Version 1 is dry-run only.
+
+## Not Technical? Start Here
+
+You do not need to know how to code to use this kit.
+
+1. Install Claude Code (or Codex/Cursor) and open this folder in it.
+2. Type: **"Set me up"**
+3. Answer the brand interview (about 10 minutes: your business, voice,
+   colors, audience).
+4. Drop your logos, headshots, and photos where the agent tells you
+   (`brand/assets/`).
+5. Ask for content. Everything lands as a draft for your review. Nothing is
+   ever posted, emailed, or scheduled without your explicit approval.
+
+You paste approved drafts into your own scheduler (Metricool, Zernio, GHL,
+Buffer) yourself, or connect a key later to unlock draft-mode handoffs.
 
 ## Try It In 90 Seconds
 

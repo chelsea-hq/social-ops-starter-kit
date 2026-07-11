@@ -39,9 +39,9 @@ def update_env(root: Path, slug: str, review_owner: str) -> None:
 
     lines = env_path.read_text().splitlines()
     replacements = {
-        "SOCIAL_OPS_DRY_RUN": "true",
-        "SOCIAL_OPS_ACTIVE_BRAND": slug,
-        "SOCIAL_OPS_REVIEW_OWNER": review_owner,
+        "MARKETING_HUB_DRY_RUN": "true",
+        "MARKETING_HUB_ACTIVE_BRAND": slug,
+        "MARKETING_HUB_REVIEW_OWNER": review_owner,
     }
     seen: set[str] = set()
     out: list[str] = []
@@ -339,9 +339,9 @@ Do not add secrets, private account screenshots, or unapproved client material.
 
     print(f"Created brand workspace: {brand_dir}")
     if args.write_env:
-        print(f"Updated local .env with SOCIAL_OPS_ACTIVE_BRAND={slug}")
+        print(f"Updated local .env with MARKETING_HUB_ACTIVE_BRAND={slug}")
     else:
-        print(f"Next: set SOCIAL_OPS_ACTIVE_BRAND={slug} in local .env")
+        print(f"Next: set MARKETING_HUB_ACTIVE_BRAND={slug} in local .env")
     return 0
 
 

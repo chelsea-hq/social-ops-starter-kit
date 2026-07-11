@@ -239,7 +239,7 @@ def build_page(assets: list[dict], *, brand: str, title: str) -> str:
     </div>
   </dialog>
   <script>
-    const KEY = "social-ops-approval-gallery";
+    const KEY = "marketing-hub-approval-gallery";
     const state = JSON.parse(localStorage.getItem(KEY) || "{{}}");
     const save = () => localStorage.setItem(KEY, JSON.stringify(state));
     const cards = [...document.querySelectorAll(".card")];

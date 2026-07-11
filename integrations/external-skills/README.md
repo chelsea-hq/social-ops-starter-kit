@@ -1,7 +1,7 @@
 # External Marketing Skills
 
 This folder documents optional companion skills that can be installed next to
-the Social Ops Starter Kit.
+the Marketing Hub Kit.
 
 Do not bundle external skill libraries into this public template by default.
 Install them locally, keep generated agent folders ignored, and preserve license
@@ -20,7 +20,7 @@ CRO, lifecycle, pricing, RevOps, ads, and launch work.
 This starter kit should not copy those skill files into `skills/`. The safer
 default is:
 
-1. keep Social Ops as the approval-first content operating system,
+1. keep Marketing Hub as the approval-first content operating system,
 2. install Corey's marketing skills locally when a user wants them,
 3. export this kit's brand context into the file those skills expect,
 4. keep all live actions dry-run and approval-gated.
@@ -43,16 +43,16 @@ The upstream installer writes to `.agents/skills/` and may symlink into
 `.claude/skills/` for Claude Code compatibility. This kit ignores those folders
 so friends do not accidentally publish a local external install.
 
-## Export Social Ops Context
+## Export Marketing Hub Context
 
 Corey's skills look for `.agents/product-marketing.md`. Generate that file from
-the active Social Ops brand:
+the active Marketing Hub brand:
 
 ```bash
 python3 scripts/export_marketing_context.py --brand example-brand
 ```
 
-If `.env` has `SOCIAL_OPS_ACTIVE_BRAND=<slug>`, you can omit `--brand`:
+If `.env` has `MARKETING_HUB_ACTIVE_BRAND=<slug>`, you can omit `--brand`:
 
 ```bash
 python3 scripts/export_marketing_context.py
@@ -64,7 +64,7 @@ contain private brand details.
 
 ## Recommended Pairings
 
-| If you are doing this in Social Ops | Optional external skill |
+| If you are doing this in Marketing Hub | Optional external skill |
 | --- | --- |
 | Brand and positioning setup | `product-marketing` |
 | Campaign planning | `content-strategy` |

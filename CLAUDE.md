@@ -7,6 +7,22 @@ This project is a portable social/content operations starter kit.
 Turn messy raw input into approved, platform-native content packages with
 brand memory, source status, approval gates, and reusable learning.
 
+## First Run ("Set me up")
+
+If the user says "Set me up" or asks for content while `brand/brand-profile.md`
+is still the unfilled template, the first job is onboarding, in this order:
+
+1. Run `skills/brand-kit-builder/SKILL.md` as an interview (plain language,
+   one question group at a time) and fill the `brand/` files from the answers.
+2. Tell the user exactly where to drop assets: logos in `brand/assets/logos/`,
+   headshots in `brand/assets/photos/founder/`, product shots in
+   `brand/assets/photos/product/`, fonts in `brand/assets/fonts/`.
+3. Only offer API keys as an optional later step (`.env.example` +
+   `ENVIRONMENT.md`). The kit works with zero keys.
+
+Refuse to generate brand content before the brand profile exists. Generate a
+short "what to do next" checklist instead.
+
 ## Working Mode
 
 Use the repo files as the source of truth:

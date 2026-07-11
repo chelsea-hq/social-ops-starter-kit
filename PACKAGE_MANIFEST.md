@@ -159,7 +159,7 @@ All integrations are dry-run by default.
 - `scripts/create_brand.py`: multi-brand workspace scaffolder.
 - `scripts/onboard.py`: guided first-run setup that creates a brand workspace,
   marketing context, first-run checklist, starter brief, and local dry-run env.
-- `scripts/export_marketing_context.py`: exports Social Ops brand context to
+- `scripts/export_marketing_context.py`: exports Marketing Hub brand context to
   `.agents/product-marketing.md` for optional external marketing skills.
 - `scripts/create_shortform_package.py`: creates a dry-run YouTube/longform
   shortform package with source record, clip plan, render spec, and scheduler

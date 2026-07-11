@@ -86,7 +86,7 @@ Useful docs:
 Keep this in `.env` until live actions are approved:
 
 ```env
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 ```
 
 ## 5. Before Sharing A Customized Version

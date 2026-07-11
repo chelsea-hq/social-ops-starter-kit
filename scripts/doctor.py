@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check whether the Social Ops Starter Kit is ready to run locally."""
+"""Check whether the Marketing Hub Kit is ready to run locally."""
 
 from __future__ import annotations
 
@@ -81,7 +81,7 @@ def rel(path: Path, root: Path) -> str:
 def check_brand(root: Path, env: dict[str, str], override: str | None) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
-    active = override or env.get("SOCIAL_OPS_ACTIVE_BRAND", "")
+    active = override or env.get("MARKETING_HUB_ACTIVE_BRAND", "")
 
     if active:
         brand_dir = root / "brands" / active
@@ -116,7 +116,7 @@ def run_sensitive_scan(root: Path) -> tuple[bool, str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=".", help="Starter-kit root")
-    parser.add_argument("--brand", help="Brand slug to validate instead of SOCIAL_OPS_ACTIVE_BRAND")
+    parser.add_argument("--brand", help="Brand slug to validate instead of MARKETING_HUB_ACTIVE_BRAND")
     parser.add_argument("--strict", action="store_true", help="Fail on warnings as well as errors")
     args = parser.parse_args()
 
@@ -135,8 +135,8 @@ def main() -> int:
 
     if not env_path.exists():
         warnings.append(".env is missing; copy .env.example to .env when configuring a real brand")
-    elif env.get("SOCIAL_OPS_DRY_RUN", "").lower() != "true":
-        warnings.append("SOCIAL_OPS_DRY_RUN is not true; keep dry-run enabled until live actions are approved")
+    elif env.get("MARKETING_HUB_DRY_RUN", "").lower() != "true":
+        warnings.append("MARKETING_HUB_DRY_RUN is not true; keep dry-run enabled until live actions are approved")
 
     brand_errors, brand_warnings = check_brand(root, env, args.brand)
     errors.extend(brand_errors)
@@ -146,11 +146,11 @@ def main() -> int:
     if not scan_ok:
         errors.append("sensitive scan failed")
 
-    print("Social Ops Starter Kit Doctor")
+    print("Marketing Hub Kit Doctor")
     print("=" * 34)
     print(f"root: {root}")
     print(f"env: {'present' if env_path.exists() else 'missing'}")
-    print(f"dry_run: {env.get('SOCIAL_OPS_DRY_RUN', 'not set') or 'blank'}")
+    print(f"dry_run: {env.get('MARKETING_HUB_DRY_RUN', 'not set') or 'blank'}")
     print()
 
     print("Provider readiness")

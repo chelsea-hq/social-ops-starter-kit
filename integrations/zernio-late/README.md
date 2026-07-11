@@ -17,7 +17,7 @@ Use Zernio/Late for scheduling approved social posts.
 
 ```env
 LATE_API_KEY=
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 ```
 
 ## Rule

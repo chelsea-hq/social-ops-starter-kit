@@ -260,7 +260,7 @@ capabilities.
 | Google Drive | `DRIVE_FOLDER_ID`, `GOOGLE_APPLICATION_CREDENTIALS` or `GOOGLE_SERVICE_ACCOUNT_KEY_PATH` | approved asset delivery folder |
 | Canva / Gamma / Adobe | provider-specific vars | lead magnet, design, presentation, and asset generation helpers |
 
-Keep `SOCIAL_OPS_DRY_RUN=true` until each provider has been tested and approved.
+Keep `MARKETING_HUB_DRY_RUN=true` until each provider has been tested and approved.
 
 ## First Agent Prompt
 

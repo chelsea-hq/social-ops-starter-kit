@@ -233,7 +233,7 @@ Brand: {answers["name"]}
 
 ## Optional Finished-Assets Handoff
 
-- [ ] Keep `SOCIAL_OPS_DRY_RUN=true`.
+- [ ] Keep `MARKETING_HUB_DRY_RUN=true`.
 - [ ] Decide whether finished assets should stay local or go to Google Drive.
 - [ ] If using Drive, fill `templates/drive-export-manifest.md`.
 - [ ] Get approval before uploading, replacing files, changing permissions, or sharing links.

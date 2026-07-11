@@ -20,7 +20,7 @@ Use GHL for CRM and workflow operations after assets are approved.
 ```env
 GHL_API_KEY=
 GHL_LOCATION_ID=
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 ```
 
 ## Safe First Output

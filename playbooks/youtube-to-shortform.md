@@ -31,7 +31,7 @@ Ask or verify before doing anything beyond planning:
 - Are there private sections to exclude?
 - Is the music/media licensed for each platform?
 - Are account/profile IDs approved?
-- Is `SOCIAL_OPS_DRY_RUN=true`?
+- Is `MARKETING_HUB_DRY_RUN=true`?
 
 ## First Command
 

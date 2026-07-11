@@ -1,5 +1,5 @@
 PYTHON ?= python3
-PACKAGE ?= /tmp/social-ops-starter-kit.zip
+PACKAGE ?= /tmp/marketing-hub-kit.zip
 BRAND_NAME ?= Acme Studio
 BRAND_SLUG ?= acme-studio
 BRAND_OFFER ?= We help expert teams turn source material into approved weekly content.

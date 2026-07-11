@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-OUTPUT_PATH="${1:-"${ROOT_DIR}/../social-ops-starter-kit.zip"}"
+OUTPUT_PATH="${1:-"${ROOT_DIR}/../marketing-hub-kit.zip"}"
 
 cd "$ROOT_DIR"
 
@@ -11,9 +11,9 @@ python3 scripts/scan_sensitive.py .
 rm -f "$OUTPUT_PATH"
 
 if git rev-parse --is-inside-work-tree >/dev/null 2>&1 && git rev-parse --verify HEAD >/dev/null 2>&1; then
-  if [ -n "$(git status --porcelain)" ] && [ "${SOCIAL_OPS_ALLOW_DIRTY_PACKAGE:-false}" != "true" ]; then
+  if [ -n "$(git status --porcelain)" ] && [ "${MARKETING_HUB_ALLOW_DIRTY_PACKAGE:-false}" != "true" ]; then
     echo "Refusing to package with uncommitted changes."
-    echo "Commit or stash changes, or set SOCIAL_OPS_ALLOW_DIRTY_PACKAGE=true for a local draft zip."
+    echo "Commit or stash changes, or set MARKETING_HUB_ALLOW_DIRTY_PACKAGE=true for a local draft zip."
     exit 1
   fi
 

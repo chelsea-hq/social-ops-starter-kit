@@ -42,7 +42,7 @@ def export_repo(root: Path, dest: Path) -> None:
 
 def main() -> int:
     root = Path(__file__).resolve().parents[1]
-    with tempfile.TemporaryDirectory(prefix="social-ops-smoke-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="marketing-hub-smoke-") as tmp:
         dest = Path(tmp) / "starter-kit"
         dest.mkdir()
         export_repo(root, dest)

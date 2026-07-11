@@ -37,7 +37,7 @@ Use this when the brand wants repeatable asset mirroring.
    gitignored local secrets folder.
 5. Share the target Drive folder with the service account email.
 6. Set local `.env` values.
-7. Keep `SOCIAL_OPS_DRY_RUN=true`.
+7. Keep `MARKETING_HUB_DRY_RUN=true`.
 8. Generate and review a manifest before any upload.
 
 ## Required Local Config
@@ -46,7 +46,7 @@ Use this when the brand wants repeatable asset mirroring.
 DRIVE_FOLDER_ID=
 GOOGLE_APPLICATION_CREDENTIALS=
 GOOGLE_SERVICE_ACCOUNT_KEY_PATH=
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 ```
 
 Use either `GOOGLE_APPLICATION_CREDENTIALS` or `GOOGLE_SERVICE_ACCOUNT_KEY_PATH`.

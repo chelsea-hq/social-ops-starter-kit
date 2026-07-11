@@ -13,6 +13,12 @@ Before writing, read:
 - `brand/offers.md`
 - the selected brief
 
+For deeper guidance while drafting, use the playbooks in `references/`:
+`voice-and-emotion.md`, `social-media.md`, `email-sequences.md`,
+`image-prompting.md`, `video-prompting.md`, `patterns-and-templates.md`,
+`in-app-microcopy.md`, `ugc-testimonials.md`, `industry-intelligence.md`.
+Load only the ones relevant to the current brief.
+
 Generate platform-native drafts. Include:
 
 - hook,

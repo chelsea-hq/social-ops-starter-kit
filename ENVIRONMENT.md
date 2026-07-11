@@ -5,8 +5,8 @@ Use `.env.example` as the onboarding checklist for optional providers.
 ## Setup Steps
 
 1. Copy `.env.example` to `.env`.
-2. Keep `SOCIAL_OPS_DRY_RUN=true`.
-3. Fill `SOCIAL_OPS_ACTIVE_BRAND` and `SOCIAL_OPS_REVIEW_OWNER`.
+2. Keep `MARKETING_HUB_DRY_RUN=true`.
+3. Fill `MARKETING_HUB_ACTIVE_BRAND` and `MARKETING_HUB_REVIEW_OWNER`.
 4. Add only the provider keys you actually plan to use.
 5. Test one provider at a time with a tiny approved dry-run.
 6. Document the purpose of each configured key in the relevant integration
@@ -74,7 +74,7 @@ Use Drive only after a content packet is approved and moved into
 3. Put `DRIVE_FOLDER_ID` in local `.env`.
 4. Point `GOOGLE_APPLICATION_CREDENTIALS` or `GOOGLE_SERVICE_ACCOUNT_KEY_PATH`
    to an uncommitted local service-account JSON file.
-5. Keep `SOCIAL_OPS_DRY_RUN=true` and generate a Drive export manifest first.
+5. Keep `MARKETING_HUB_DRY_RUN=true` and generate a Drive export manifest first.
 6. Review the manifest with the human before any upload or replacement.
 
 See `integrations/drive/README.md` and `templates/drive-export-manifest.md` for

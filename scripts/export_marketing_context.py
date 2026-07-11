@@ -38,11 +38,11 @@ def resolve_brand_dir(root: Path, brand: str | None) -> Path:
             raise FileNotFoundError(f"brands/{brand}/ does not exist")
         return brand_dir
 
-    env_brand = read_env(root / ".env").get("SOCIAL_OPS_ACTIVE_BRAND")
+    env_brand = read_env(root / ".env").get("MARKETING_HUB_ACTIVE_BRAND")
     if env_brand:
         brand_dir = root / "brands" / env_brand
         if not brand_dir.exists():
-            raise FileNotFoundError(f"SOCIAL_OPS_ACTIVE_BRAND={env_brand}, but brands/{env_brand}/ does not exist")
+            raise FileNotFoundError(f"MARKETING_HUB_ACTIVE_BRAND={env_brand}, but brands/{env_brand}/ does not exist")
         return brand_dir
 
     single_brand_dir = root / "brand"
@@ -62,7 +62,7 @@ def render_context(root: Path, brand_dir: Path) -> str:
     sections: list[str] = [
         "# Product Marketing Context",
         "",
-        "Generated from Social Ops Starter Kit brand files.",
+        "Generated from Marketing Hub Kit brand files.",
         "",
         "This file is intended for optional external marketing skills that look",
         "for `.agents/product-marketing.md`. It contains the user's brand context,",

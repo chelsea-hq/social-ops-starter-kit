@@ -13,7 +13,7 @@ cp .env.example .env
 Keep:
 
 ```env
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 ```
 
 ## The demo gallery has no assets
@@ -93,5 +93,5 @@ or stash changes first.
 For a local draft zip only:
 
 ```bash
-SOCIAL_OPS_ALLOW_DIRTY_PACKAGE=true make package
+MARKETING_HUB_ALLOW_DIRTY_PACKAGE=true make package
 ```

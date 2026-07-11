@@ -83,7 +83,7 @@ Before posting or scheduling, confirm:
 ## Optional Env Vars
 
 ```env
-SOCIAL_OPS_DRY_RUN=true
+MARKETING_HUB_DRY_RUN=true
 YOUTUBE_DATA_API_KEY=
 YOUTUBE_CLIENT_ID=
 YOUTUBE_CLIENT_SECRET=

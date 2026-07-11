@@ -64,7 +64,7 @@ def load_terms(root: Path, explicit_terms: list[str]) -> list[str]:
     local_file = root / ".sensitive-terms"
     if local_file.exists():
         terms.extend(line.strip() for line in local_file.read_text().splitlines())
-    env_terms = os.getenv("SOCIAL_OPS_SENSITIVE_TERMS", "")
+    env_terms = os.getenv("MARKETING_HUB_SENSITIVE_TERMS", "")
     if env_terms:
         terms.extend(part.strip() for part in env_terms.split(","))
     terms.extend(explicit_terms)

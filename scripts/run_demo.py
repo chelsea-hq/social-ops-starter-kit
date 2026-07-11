@@ -58,7 +58,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=".", help="Starter-kit root")
     parser.add_argument("--brand", default="Harbor Desk Studio", help="Demo brand name")
-    parser.add_argument("--title", default="Social Ops Demo Approval Gallery", help="Gallery title")
+    parser.add_argument("--title", default="Marketing Hub Demo Approval Gallery", help="Gallery title")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
