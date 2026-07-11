@@ -4,11 +4,15 @@ Status: MIT licensed starter template
 
 `MIT` · `dry-run first` · `zero-key demo` · `agent-ready` · `video repurposing` · `Drive handoff`
 
-This is a friend-safe starter kit for running an approval-first content
-operating system with Claude Code, Codex, Cursor, or another agent.
+An open skill pack and folder system for running your marketing with an AI
+agent (Claude Code, Codex, Cursor). Built from a working operator's real
+production stack: the 20+ skills, the folder conventions, the connector
+choices, and the hard-won operating rules (drafts-first, backoff, brand
+memory) that run content for multiple real brands every week.
 
-It turns raw ideas, transcripts, notes, calls, screenshots, and research into
-structured content packs:
+You bring a folder named after your business. The skills turn raw ideas,
+transcripts, notes, calls, screenshots, and research into structured content
+packs:
 
 1. Brand profile
 2. Source intake
@@ -41,31 +45,25 @@ You do not need to know how to code to use this kit.
 You paste approved drafts into your own scheduler (Metricool, Zernio, GHL,
 Buffer) yourself, or connect a key later to unlock draft-mode handoffs.
 
-## The Visual Hub
+The first thing "Set me up" does after the interview is render sample
+graphics **in your own colors** into the local approval gallery, so you see
+your brand working before you connect anything.
 
-The kit ships with a local dashboard that shows your whole marketing operation:
-setup progress, brand assets, the content pipeline, and connector status.
+![Branded graphics in the approval gallery](docs/screenshots/gallery-branded.png)
+
+## Already Have A Project Folder?
+
+You do not have to start from this repo. Copy the skills into any existing
+project:
 
 ```bash
-make hub
-# or: cd hub && npm install && npm run dev
+python3 scripts/install_skills.py /path/to/your-project
 ```
 
-Then open http://localhost:8799
-
-![Hub overview with a brand loaded](docs/screenshots/hub-overview.png)
-
-The hub starts neutral and **recolors itself with your brand** the moment you
-add hex colors to `brand/design.md` and drop a logo into
-`brand/assets/logos/`. Upload slots on the Brand &amp; Assets page write
-straight into the folders your agent reads:
-
-![Brand asset upload slots](docs/screenshots/hub-assets.png)
-
-The Connectors page shows every optional provider, whether its key is present
-in `.env` (true/false only, values are never displayed), and what connecting
-it unlocks. Everything runs locally; nothing is hosted or sent anywhere. See
-`hub/README.md`.
+That drops the whole skill pack into `your-project/.claude/skills/` plus the
+brand templates, and your agent picks them up on the next session. Starting
+fresh instead? Use this repo as a GitHub template and name the new repo after
+your business.
 
 ## Try It In 90 Seconds
 
@@ -312,6 +310,22 @@ The safe pattern is:
 5. Upload manually or through a dry-run-tested adapter.
 
 </details>
+
+## The Stack And The Knowledge
+
+The skills are the product, but the operating knowledge is the moat you get
+for free:
+
+- `ENVIRONMENT.md` + `integrations/`: every connector worth using (Zernio,
+  Metricool, GHL, Beehiiv, Resend, kie.ai, ElevenLabs, and 20 more), what
+  each key unlocks, and the order to add them in (spoiler: start with none).
+- `patterns/`: 15 sanitized operating patterns learned in production, like
+  why publishing needs request spacing and 403 backoff
+  (`integrations/zernio-late/zernio_post.py` is the working reference).
+- `playbooks/`: the repeatable workflows (intake to brief, longform to
+  shortform, render specs, approval packets).
+- `skills/`: 21 portable agent skills, from brand interview to a full week
+  of content from one transcript (`skills/week-of-content-engine/`).
 
 ## Folder Map
 

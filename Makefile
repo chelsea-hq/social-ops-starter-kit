@@ -10,10 +10,10 @@ SOURCE_URL ?= https://www.youtube.com/watch?v=example
 SOURCE_SLUG ?= founder-interview
 SHORTFORM_PLATFORMS ?= TikTok, Instagram Reels, YouTube Shorts
 
-.PHONY: doctor demo audit scan pycheck check smoke package clean-demo create-brand onboard export-marketing-context shortform-package hub
+.PHONY: doctor demo audit scan pycheck check smoke package clean-demo create-brand onboard export-marketing-context shortform-package brand-graphics
 
-hub:
-	cd hub && npm install && npm run dev
+brand-graphics:
+	$(PYTHON) scripts/render_brand_graphics.py
 
 doctor:
 	$(PYTHON) scripts/doctor.py

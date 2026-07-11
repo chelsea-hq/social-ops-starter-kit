@@ -17,7 +17,11 @@ is still the unfilled template, the first job is onboarding, in this order:
 2. Tell the user exactly where to drop assets: logos in `brand/assets/logos/`,
    headshots in `brand/assets/photos/founder/`, product shots in
    `brand/assets/photos/product/`, fonts in `brand/assets/fonts/`.
-3. Only offer API keys as an optional later step (`.env.example` +
+3. Finish with the visual payoff: run
+   `python3 scripts/render_brand_graphics.py` and tell the user to open
+   `content/review/index.html`. They should see sample graphics in their own
+   colors within the first ten minutes.
+4. Only offer API keys as an optional later step (`.env.example` +
    `ENVIRONMENT.md`). The kit works with zero keys.
 
 Refuse to generate brand content before the brand profile exists. Generate a
@@ -35,7 +39,6 @@ Use the repo files as the source of truth:
 - `obsidian/` for note templates
 - `playbooks/` for workflow rules
 - `skills/` for reusable agent behavior
-- `hub/` for the local visual dashboard (`make hub`, http://localhost:8799)
 
 If the user has multiple brands, ask which brand is active and load only that
 brand's files before creating content.

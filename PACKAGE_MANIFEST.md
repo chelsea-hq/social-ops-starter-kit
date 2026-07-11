@@ -25,18 +25,15 @@ This starter kit includes a complete, approval-first content operating system.
 - `docs/screenshots/README.md`: suggested screenshots and GIFs for GitHub.
 - `.github/workflows/ci.yml`: GitHub Actions smoke checks.
 
-## Visual Hub
+## Brand Graphics Payoff
 
-- `hub/`: local-first Next.js dashboard over the kit (run with `make hub`,
-  opens at http://localhost:8799).
-- Overview: setup checklist computed live from the kit's files.
-- Brand & Assets: upload slots that write into `brand/assets/`.
-- Pipeline: the `content/` folders as a board; `sample-` and demo files are
-  shown but excluded from real counts.
-- Connectors: per-provider key presence from `.env` (true/false only; values
-  never displayed).
-- Brand-adaptive theme: accent color from `brand/design.md` hex codes, logo
-  from `brand/assets/logos/`. Local-only; never deploy publicly as-is.
+- `scripts/render_brand_graphics.py`: renders sample graphics (quote card,
+  stat callout, cover) in the active brand's own colors into
+  `content/renders/brand-preview/` and rebuilds the approval gallery. Zero
+  dependencies, no keys; this is the first-run "see your brand working"
+  moment after "Set me up".
+- `scripts/install_skills.py`: copies the skill pack and brand templates into
+  any existing project folder (`.claude/skills/`).
 
 ## Brand Memory
 

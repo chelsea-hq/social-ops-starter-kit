@@ -17,8 +17,8 @@ This asks for the basics, creates `brands/<slug>/`, writes
 and keeps the kit in dry-run mode.
 
 Not technical? Open this folder in Claude Code (or Codex/Cursor) and type
-"Set me up" instead; the agent runs the interview for you. You can also watch
-setup progress visually with `make hub` (see the README's "The Visual Hub").
+"Set me up" instead; the agent runs the interview for you and finishes by
+rendering sample graphics in your own colors into the approval gallery.
 
 Manual path:
 
