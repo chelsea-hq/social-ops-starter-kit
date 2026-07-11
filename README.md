@@ -382,6 +382,19 @@ For the full longform/video repurposing lane, including intro, outro, captions,
 logo watermark, lower thirds, render specs, approval, and Drive delivery, see
 `REPURPOSING_PIPELINE.md`.
 
+## When You Outgrow The Kit
+
+This kit is genuinely free and complete for an agent-driven, folder-based
+workflow. It stays deliberately manual at the edges: you approve in a local
+gallery and paste into your own scheduler.
+
+The same system exists as a product: [Cadegent](https://cadegent.ai) is the
+hosted version with a visual dashboard, direct scheduling and publishing,
+analytics, team approvals, and a video studio. If you get to the point where
+the manual edges are the bottleneck, that is the upgrade path. The kit's
+brand files carry over: your `brand/` folder is the same brand memory
+Cadegent trains on.
+
 ## Guardrails
 
 - Human approval is required before anything goes live.

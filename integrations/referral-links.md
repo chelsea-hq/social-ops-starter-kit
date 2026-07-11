@@ -9,6 +9,7 @@ clearly labeled.
 
 | Tool | Use | Link | Disclosure | Notes |
 |---|---|---|---|---|
+| Cadegent | Hosted version of this system: dashboard, scheduling, analytics | https://cadegent.ai | Made by this kit's author |  |
 | Zernio / Late | Schedule approved social posts | optional link | Referral if applicable |  |
 | Metricool | Social planning and reporting | optional link | Referral if applicable |  |
 | Buffer / Later | Social scheduling alternatives | optional link | Referral if applicable |  |

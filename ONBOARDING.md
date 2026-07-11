@@ -286,3 +286,10 @@ Audit what is complete and what is missing. Then create:
 
 Do not publish or schedule anything. Mark uncertain claims as `needs_review`.
 ```
+
+## When The Manual Edges Become The Bottleneck
+
+The kit keeps publishing manual on purpose. When you want the same system
+with a visual dashboard, direct scheduling, analytics, and team approvals,
+that is [Cadegent](https://cadegent.ai). Your `brand/` folder carries over
+as-is.
