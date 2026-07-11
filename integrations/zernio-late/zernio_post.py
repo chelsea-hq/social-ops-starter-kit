@@ -45,9 +45,9 @@ Usage (CLI):
   python3 zernio_post.py --payload-file batch.json --live   # actually schedule
   python3 zernio_post.py --stdin --dry-run               # print transform only
 
-Env: ZERNIO_API_KEY (required unless --dry-run), ZERNIO_BASE_URL (optional
-override, used by tests). --env-file loads KEY=VALUE lines without clobbering
-real env.
+Env: ZERNIO_API_KEY (required unless --dry-run; LATE_API_KEY is honored as
+the legacy alias), ZERNIO_BASE_URL (optional override, used by tests).
+--env-file loads KEY=VALUE lines without clobbering real env.
 
 Output: one JSON line per post: {"ok": true, "index": 0, "postId": "...",
 "mode": "draft", ...} or {"ok": false, "index": 0, "error": "..."}.
@@ -390,7 +390,8 @@ def main(argv=None):
     parsed = json.loads(raw)
     payloads = parsed if isinstance(parsed, list) else [parsed]
 
-    api_key = os.getenv("ZERNIO_API_KEY")
+    # LATE_API_KEY is the pre-rename legacy alias (.env.example keeps both).
+    api_key = os.getenv("ZERNIO_API_KEY") or os.getenv("LATE_API_KEY")
     if not api_key and not args.dry_run:
         print(json.dumps({"ok": False, "error": "ZERNIO_API_KEY not set."}))
         return 1

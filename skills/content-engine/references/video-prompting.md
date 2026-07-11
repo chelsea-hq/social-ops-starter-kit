@@ -5,7 +5,7 @@ and similar models. Grounded in research on cinematic video generation and adapt
 to your brand voice and visual system.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`). Replace brand colors,
+> from the project's brand profile (`brand/brand-profile.md`). Replace brand colors,
 > visual style descriptors, taglines, and product references with your brand's specifics.
 
 ## Table of Contents

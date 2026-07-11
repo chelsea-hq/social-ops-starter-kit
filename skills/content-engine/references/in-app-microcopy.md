@@ -4,7 +4,7 @@ UI copy for buttons, errors, onboarding, tooltips, empty states, loading states,
 and all in-product text. Every word inside the product carries the brand voice.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`). Replace product
+> from the project's brand profile (`brand/brand-profile.md`). Replace product
 > feature names, onboarding steps, and tooltip descriptions with your product's specifics.
 
 ## Table of Contents
@@ -67,7 +67,7 @@ rather than across a crowded space.
 
 ### Welcome Screen
 
-Substitute from your brand profile (`.claude/brand-profile.md`):
+Substitute from your brand profile (`brand/brand-profile.md`):
 
 ```
 Headline: "Welcome to {product_space_name}"
@@ -97,7 +97,7 @@ Step 3: "Your {output_concept}"
 
 ### Primary Input Screen
 
-Substitute from your brand profile (`.claude/brand-profile.md`):
+Substitute from your brand profile (`brand/brand-profile.md`):
 
 ```
 Headline: "{input_action_headline}"
@@ -139,7 +139,7 @@ Instructions: "{accepted_formats}. {what_happens_next_description}."
 
 ### Processing in Progress
 
-Substitute from your brand profile (`.claude/brand-profile.md`) and describe your product's actual processing stages:
+Substitute from your brand profile (`brand/brand-profile.md`) and describe your product's actual processing stages:
 
 ```
 State 1: "{upload_stage_message}..."
@@ -193,7 +193,7 @@ Headline: "No saved drafts yet. Your work-in-progress will show up here."
 
 ### Examples
 
-Substitute from your brand profile (`.claude/brand-profile.md`) and list your product's key features and their tooltip descriptions:
+Substitute from your brand profile (`brand/brand-profile.md`) and list your product's key features and their tooltip descriptions:
 
 | Element | Tooltip |
 |---------|---------|
@@ -216,7 +216,7 @@ Substitute from your brand profile (`.claude/brand-profile.md`) and list your pr
 
 ### Push Notification Templates
 
-Substitute from your brand profile (`.claude/brand-profile.md`):
+Substitute from your brand profile (`brand/brand-profile.md`):
 
 ```
 [RESULTS READY]

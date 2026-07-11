@@ -4,7 +4,7 @@ Expanded structural patterns, output templates, anti-patterns, and objection han
 for all written content formats.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`).
+> from the project's brand profile (`brand/brand-profile.md`).
 
 ## Table of Contents
 

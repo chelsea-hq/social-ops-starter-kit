@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { CONNECTOR_GROUPS } from "./connectors";
 
 /** Repo root: the hub lives at <root>/hub. */
 export const REPO_ROOT = path.resolve(process.cwd(), "..");
@@ -237,6 +238,19 @@ const STAGES: { key: string; label: string }[] = [
   { key: "published", label: "Published" },
 ];
 
+/** Demo/gallery artifacts that scripts generate (run_demo.py,
+ * build_approval_gallery.py). They are display machinery, not work items,
+ * so they count as samples just like `sample-` files. */
+const GENERATED_NAMES = new Set(["index.html", "assets.json", "state.json"]);
+
+function isSampleFile(name: string): boolean {
+  return (
+    name.startsWith("sample-") ||
+    name.startsWith("demo-") ||
+    GENERATED_NAMES.has(name)
+  );
+}
+
 /** List stage files, looking one level into organizing subfolders
  * (e.g. inbox/transcripts/). Folders themselves are not work items. */
 function walkStage(dir: string, depth = 0): StageInfo["files"] {
@@ -256,7 +270,7 @@ function walkStage(dir: string, depth = 0): StageInfo["files"] {
         out.push({
           name,
           mtime: st.mtimeMs,
-          isSample: name.startsWith("sample-"),
+          isSample: isSampleFile(name),
         });
       }
     } catch {
@@ -339,7 +353,12 @@ export function getChecklist(): ChecklistItem[] {
     },
     {
       label: "Connect a tool (optional)",
-      done: env.keys.size > 0,
+      // Registry-driven, not env.keys.size: .env.example ships harmless
+      // defaults (MARKETING_HUB_DRY_RUN, ADHX_API_BASE, GHL_VERSION), so a
+      // fresh copy of it must not count as "connected".
+      done: CONNECTOR_GROUPS.flatMap((g) => g.connectors).some((c) =>
+        c.envKeys.some((k) => env.keys.has(k)),
+      ),
       hint: "Copy .env.example to .env and add one key at a time. Zero keys is fine.",
       href: "/connectors",
     },

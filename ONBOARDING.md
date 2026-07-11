@@ -16,6 +16,10 @@ This asks for the basics, creates `brands/<slug>/`, writes
 `marketing-context.md`, creates a first-run checklist, creates a starter brief,
 and keeps the kit in dry-run mode.
 
+Not technical? Open this folder in Claude Code (or Codex/Cursor) and type
+"Set me up" instead; the agent runs the interview for you. You can also watch
+setup progress visually with `make hub` (see the README's "The Visual Hub").
+
 Manual path:
 
 1. Fill out `brand/design.md`.
@@ -256,7 +260,9 @@ capabilities.
 | Firecrawl | `FIRECRAWL_API_KEY` | allowed public page extraction and crawls |
 | Deepgram / AssemblyAI | `DEEPGRAM_API_KEY`, `ASSEMBLYAI_API_KEY` | speech-to-text |
 | ElevenLabs | `ELEVENLABS_API_KEY` | approved voiceover |
-| GHL / ManyChat / Late | provider-specific vars | CRM, keyword flows, scheduling after approval |
+| GHL / ManyChat | provider-specific vars | CRM, keyword flows after approval |
+| Zernio (formerly Late) | `ZERNIO_API_KEY` (legacy `LATE_API_KEY`) | draft-first social scheduling after approval |
+| Metricool | `METRICOOL_USER_TOKEN`, `METRICOOL_BLOG_ID` | planner and reporting handoff |
 | Google Drive | `DRIVE_FOLDER_ID`, `GOOGLE_APPLICATION_CREDENTIALS` or `GOOGLE_SERVICE_ACCOUNT_KEY_PATH` | approved asset delivery folder |
 | Canva / Gamma / Adobe | provider-specific vars | lead magnet, design, presentation, and asset generation helpers |
 

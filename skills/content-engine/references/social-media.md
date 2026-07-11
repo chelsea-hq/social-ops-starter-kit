@@ -5,7 +5,7 @@ The core voice (intentional simplicity, layered emotion, controlled intensity,
 human over hype) applies across all platforms. What changes is the adaptation.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`).
+> from the project's brand profile (`brand/brand-profile.md`).
 
 ## Table of Contents
 

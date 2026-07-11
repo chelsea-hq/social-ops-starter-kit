@@ -4,7 +4,7 @@ How to build email sequences that maintain brand voice across welcome,
 nurture, conversion, post-purchase, upgrade, and re-engagement flows.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`).
+> from the project's brand profile (`brand/brand-profile.md`).
 
 ## Table of Contents
 

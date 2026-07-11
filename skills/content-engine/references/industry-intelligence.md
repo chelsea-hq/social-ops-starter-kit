@@ -4,7 +4,7 @@ Research-backed conversion psychology, competitor positioning analysis,
 platform algorithm intelligence, and regulatory requirements.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`). Replace competitor
+> from the project's brand profile (`brand/brand-profile.md`). Replace competitor
 > tables, pricing anchors, and disclosure language with your brand's specifics.
 
 ## Table of Contents
@@ -72,7 +72,7 @@ all stages in a single piece of content.
 
 ### Your Competitive Landscape
 
-Substitute from your brand profile (`.claude/brand-profile.md`). Build a competitor positioning table with this structure:
+Substitute from your brand profile (`brand/brand-profile.md`). Build a competitor positioning table with this structure:
 
 | Competitor Type | Examples | Their Positioning | {brand_name} Differentiation |
 |----------------|----------|-------------------|-------------------------------|
@@ -161,7 +161,7 @@ AI-generated content disclosure is evolving rapidly. Stay current with:
 
 ### Brand-Specific Disclosure Language
 
-Substitute from your brand profile (`.claude/brand-profile.md`):
+Substitute from your brand profile (`brand/brand-profile.md`):
 
 - For AI-generated images: "Visual created with AI"
 - For AI-generated video: "Video generated with AI"

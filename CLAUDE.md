@@ -35,6 +35,7 @@ Use the repo files as the source of truth:
 - `obsidian/` for note templates
 - `playbooks/` for workflow rules
 - `skills/` for reusable agent behavior
+- `hub/` for the local visual dashboard (`make hub`, http://localhost:8799)
 
 If the user has multiple brands, ask which brand is active and load only that
 brand's files before creating content.

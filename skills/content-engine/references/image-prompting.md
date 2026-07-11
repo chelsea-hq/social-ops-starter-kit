@@ -5,7 +5,7 @@ DALL-E, and similar diffusion models. Derived from research on commercial-grade
 image generation and adapted to your brand's visual system.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`). Replace brand colors,
+> from the project's brand profile (`brand/brand-profile.md`). Replace brand colors,
 > visual style descriptors, and signature materials with your brand's specifics.
 
 ## Table of Contents
@@ -106,7 +106,7 @@ for methodology.
 
 **CRITICAL DIRECTIVES (always include):**
 
-Substitute from your brand profile (`.claude/brand-profile.md`):
+Substitute from your brand profile (`brand/brand-profile.md`):
 
 ```
 CRITICAL DIRECTIVES:
@@ -237,7 +237,7 @@ stop and adjust parameters before completing the batch.
 
 ### Brand Signature Materials
 
-Substitute from your brand profile (`.claude/brand-profile.md`). Define 3-5 signature material descriptions that embody your brand's visual language:
+Substitute from your brand profile (`brand/brand-profile.md`). Define 3-5 signature material descriptions that embody your brand's visual language:
 
 > Example (tech brand with gold/midnight palette):
 > - Gold metallic: "brushed metallic gold surface catching warm directional light, subtle reflections shifting across the grain, luxurious without being gaudy"

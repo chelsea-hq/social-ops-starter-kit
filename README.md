@@ -163,7 +163,9 @@ Manual path:
 7. Create a marketing context from `templates/marketing-context.md` when the
    brand needs clearer positioning, customer language, proof, or channel rules.
 8. Ask your agent to create a campaign brief using `playbooks/intake-to-brief.md`.
-9. Ask your agent to generate a content pack with `skills/content-engine/SKILL.md`.
+9. Ask your agent to generate a content pack with `skills/content-engine/SKILL.md`,
+   or turn one transcript into a full scheduled week with
+   `skills/week-of-content-engine/SKILL.md`.
 10. Score or QA drafts with `templates/post-scorecard.md` and
     `skills/content-qa/SKILL.md`.
 11. Review the packet in `content/review/`.

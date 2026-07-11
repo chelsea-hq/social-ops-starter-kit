@@ -4,7 +4,7 @@ How to collect, curate, and write user-generated content, testimonials,
 client stories, and social proof that maintains brand voice.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`). Replace product
+> from the project's brand profile (`brand/brand-profile.md`). Replace product
 > names, collection questions, and transformation framing with your brand's specifics.
 
 ## Table of Contents
@@ -43,7 +43,7 @@ feeling of satisfaction.
 
 ### Prompt Questions
 
-Substitute from your brand profile (`.claude/brand-profile.md`) and customize these questions for your product's workflow and outcomes:
+Substitute from your brand profile (`brand/brand-profile.md`) and customize these questions for your product's workflow and outcomes:
 
 1. "What did your [workflow/routine] look like before {brand_name}, and what does it look like now?"
 2. "What was the moment you realized this was [saving you real time / making a real difference]?"
@@ -179,7 +179,7 @@ Where they are today. Grounded, specific, not hyperbolic.
 
 ### Data-Based Social Proof
 
-Substitute from your brand profile (`.claude/brand-profile.md`) and use your actual metrics:
+Substitute from your brand profile (`brand/brand-profile.md`) and use your actual metrics:
 
 - "Join [users] who [achieve primary outcome] from a single [input]"
 - "Average [metric]: [number] [unit] on [task]"

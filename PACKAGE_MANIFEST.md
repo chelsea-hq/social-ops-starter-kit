@@ -14,7 +14,7 @@ This starter kit includes a complete, approval-first content operating system.
   checklist.
 - `SKILL_PACK.md`: Codex and Claude skill-pack usage notes.
 - `CONTRIBUTING.md`: safety-first contribution rules.
-- `LICENSE.md`: license decision placeholder before public release.
+- `LICENSE.md`: MIT license.
 - `PROVENANCE_AND_IP.md`: public-release and borrowed-framework safety rules.
 - `Makefile`: one-command local checks, demo, audit, smoke test, and package.
 - `docs/DEMO.md`: zero-key demo walkthrough.
@@ -24,6 +24,19 @@ This starter kit includes a complete, approval-first content operating system.
   social, video, research, and agent-testing repos.
 - `docs/screenshots/README.md`: suggested screenshots and GIFs for GitHub.
 - `.github/workflows/ci.yml`: GitHub Actions smoke checks.
+
+## Visual Hub
+
+- `hub/`: local-first Next.js dashboard over the kit (run with `make hub`,
+  opens at http://localhost:8799).
+- Overview: setup checklist computed live from the kit's files.
+- Brand & Assets: upload slots that write into `brand/assets/`.
+- Pipeline: the `content/` folders as a board; `sample-` and demo files are
+  shown but excluded from real counts.
+- Connectors: per-provider key presence from `.env` (true/false only; values
+  never displayed).
+- Brand-adaptive theme: accent color from `brand/design.md` hex codes, logo
+  from `brand/assets/logos/`. Local-only; never deploy publicly as-is.
 
 ## Brand Memory
 
@@ -69,7 +82,12 @@ This starter kit includes a complete, approval-first content operating system.
 ## Skills
 
 - Brand kit builder.
-- Content engine.
+- Content engine, with deep-dive playbooks in
+  `skills/content-engine/references/` (social media, email sequences, image
+  and video prompting, voice and emotion, UGC/testimonials, in-app microcopy,
+  industry intelligence, patterns and templates).
+- Week-of-content engine: one transcript into a full scheduled week
+  (`skills/week-of-content-engine/`).
 - Content calendar.
 - Repurpose longform.
 - Video repurpose.
@@ -135,7 +153,9 @@ All integrations are dry-run by default.
 - ElevenLabs voiceover.
 - Gemini/media-generation placeholders.
 - n8n/Make/Zapier/custom webhook placeholders.
-- Zernio/Late scheduler path.
+- Zernio/Late scheduler path, including the draft-first `zernio_post.py`
+  helper with throttling, backoff, and idempotent retries.
+- Metricool planner/reporting adapter plan.
 - Google Drive export/mirror path.
 - Beehiiv newsletter drafts.
 - Resend email path.

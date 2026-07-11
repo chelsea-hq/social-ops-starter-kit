@@ -70,10 +70,13 @@ export const CONNECTOR_GROUPS: ConnectorGroup[] = [
     group: "Research",
     blurb: "Cited research, competitor discovery, and public-page extraction.",
     connectors: [
-      { name: "Exa", envKeys: ["EXA_API_KEY"], unlocks: "Semantic web search with citations for research briefs." },
+      { name: "Exa", envKeys: ["EXA_API_KEY"], unlocks: "Semantic web search with citations for research briefs.", doc: "integrations/exa/README.md" },
       { name: "Firecrawl", envKeys: ["FIRECRAWL_API_KEY"], unlocks: "Clean page extraction for competitor and topic research.", doc: "integrations/firecrawl/README.md" },
       { name: "Apify", envKeys: ["APIFY_API_TOKEN"], unlocks: "Social and creator scrape jobs from public sources.", doc: "integrations/apify/README.md" },
       { name: "Supadata", envKeys: ["SUPADATA_API_KEY"], unlocks: "YouTube transcripts and channel data for repurposing.", doc: "integrations/supadata/README.md" },
+      { name: "X / ADHX", envKeys: ["X_BEARER_TOKEN"], unlocks: "Public X post and thread ingestion for source context.", doc: "integrations/x-fetch/README.md" },
+      { name: "YouTube Data API", envKeys: ["YOUTUBE_DATA_API_KEY"], unlocks: "Video metadata and captions for the shortform lane.", doc: "integrations/youtube-shortform/README.md" },
+      { name: "Pexels / Pixabay", envKeys: ["PEXELS_API_KEY", "PIXABAY_API_KEY"], unlocks: "Free stock photo and video search for b-roll.", doc: "integrations/stock-media/README.md" },
     ],
   },
   {
@@ -84,6 +87,7 @@ export const CONNECTOR_GROUPS: ConnectorGroup[] = [
       { name: "fal.ai", envKeys: ["FAL_KEY"], unlocks: "Fast image models for thumbnails and variants.", doc: "integrations/fal-ai/README.md" },
       { name: "Runway", envKeys: ["RUNWAY_API_KEY"], unlocks: "Text-to-video b-roll generation." },
       { name: "HeyGen", envKeys: ["HEYGEN_API_KEY"], unlocks: "Avatar and talking-head video generation." },
+      { name: "Suno", envKeys: ["SUNO_API_KEY"], unlocks: "Music generation for approved video soundtracks.", doc: "integrations/media-generation/README.md" },
       { name: "Google Gemini", envKeys: ["GEMINI_API_KEY", "GOOGLE_API_KEY"], unlocks: "Gemini image and video models." },
       { name: "Hyperframes", envKeys: ["HYPERFRAMES_API_KEY"], unlocks: "Programmable motion graphics lane.", doc: "integrations/hyperframes/README.md" },
     ],

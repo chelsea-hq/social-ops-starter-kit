@@ -4,7 +4,7 @@ Deep reference for brand voice, emotional layering methodology,
 audience psychology, and language banks.
 
 > **Brand customization**: Sections marked with `{variable}` should be substituted
-> from the project's brand profile (`.claude/brand-profile.md`).
+> from the project's brand profile (`brand/brand-profile.md`).
 
 ## Table of Contents
 

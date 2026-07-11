@@ -24,3 +24,28 @@ jobs:
           python3 scripts/release_audit.py
           python3 scripts/scan_sensitive.py .
           python3 scripts/smoke_test.py
+
+  hub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: hub/package-lock.json
+
+      - name: Install hub dependencies
+        working-directory: hub
+        run: npm ci
+
+      - name: Typecheck hub
+        working-directory: hub
+        run: npm run typecheck
+
+      - name: Build hub
+        working-directory: hub
+        run: npm run build

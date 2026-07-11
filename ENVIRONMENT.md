@@ -20,8 +20,8 @@ Use `.env.example` as the onboarding checklist for optional providers.
 - Media generation: Kie.ai, Gemini, Google, fal.ai, Runway, HeyGen, Suno,
   Hyperframes, local GPU models.
 - Audio and transcription: Deepgram, AssemblyAI, ElevenLabs.
-- CRM, funnel, scheduler, and delivery: GHL, Late/Zernio, Drive, Beehiiv,
-  Resend, ManyChat.
+- CRM, funnel, scheduler, and delivery: GHL, Zernio (formerly Late),
+  Metricool, Drive, Beehiiv, Resend, ManyChat.
 - Design and lead-magnet helpers: Canva, Gamma, Adobe, Aura/design.md, Stitch.
 - Automation bridge: n8n, Make, Zapier, custom webhooks.
 
@@ -51,7 +51,7 @@ For a low-friction first setup:
 
 1. Brand files and dry-run only.
 2. Stock/source keys: Pexels, Pixabay, Supadata, Exa, Firecrawl.
-3. Publishing and capture keys: GHL, ManyChat, Late/Zernio, Drive.
+3. Publishing and capture keys: GHL, ManyChat, Zernio, Metricool, Drive.
 4. Media keys: Kie.ai, fal.ai, Google/Gemini, Hyperframes, ElevenLabs.
 5. Automation keys: n8n, Make, Zapier, custom webhooks.
 

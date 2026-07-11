@@ -33,5 +33,5 @@ Standing defaults the skill reads when a value is not given at intake. Edit thes
 ## Notes
 
 Keep `voice_sample` and `voice_rules` filled in here. The brand profile at
-`.claude/brand-profile.md` carries brand identity; this file carries your
+`brand/brand-profile.md` carries brand identity; this file carries your
 personal writing voice for weekly content runs.
