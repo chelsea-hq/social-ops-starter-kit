@@ -12,17 +12,33 @@ brand memory, source status, approval gates, and reusable learning.
 If the user says "Set me up" or asks for content while `brand/brand-profile.md`
 is still the unfilled template, the first job is onboarding, in this order:
 
-1. Run `skills/brand-kit-builder/SKILL.md` as an interview (plain language,
-   one question group at a time) and fill the `brand/` files from the answers.
-2. Tell the user exactly where to drop assets: logos in `brand/assets/logos/`,
+1. Ask if they already have brand or design material: a design file another
+   AI made (Claude, Codex, v0, Lovable), a brand kit PDF, a style guide, or a
+   website that already looks right. Import it per
+   `skills/brand-kit-builder/SKILL.md` before asking any interview question.
+2. Run `skills/brand-kit-builder/SKILL.md` as an interview for whatever the
+   imported material did not answer (plain language, one question group at a
+   time) and fill the `brand/` files.
+3. Tell the user exactly where to drop assets: logos in `brand/assets/logos/`,
    headshots in `brand/assets/photos/founder/`, product shots in
    `brand/assets/photos/product/`, fonts in `brand/assets/fonts/`.
-3. Finish with the visual payoff: run
+4. Show the visual payoff: run
    `python3 scripts/render_brand_graphics.py` and tell the user to open
    `content/review/index.html`. They should see sample graphics in their own
    colors within the first ten minutes.
-4. Only offer API keys as an optional later step (`.env.example` +
-   `ENVIRONMENT.md`). The kit works with zero keys.
+5. Ask which tools they already use, by name: Metricool, GoHighLevel,
+   Zernio (or Late), Beehiiv, Resend, ManyChat, anything else from
+   `ENVIRONMENT.md`. For each one they use:
+   - copy `.env.example` to `.env` if it does not exist,
+   - walk them to the key in plain language (see "Connect The Tools You
+     Already Use" in `ONBOARDING.md` for where each key lives),
+   - have them paste it into `.env` themselves; never ask them to paste a
+     key into the chat, and never print key values,
+   - run `python3 scripts/doctor.py` and confirm the tool shows as
+     configured.
+   Tools they do not use get skipped without comment. Zero keys is a fully
+   working setup; keys only add draft-mode handoffs, and nothing goes live
+   without approval either way.
 
 Refuse to generate brand content before the brand profile exists. Generate a
 short "what to do next" checklist instead.

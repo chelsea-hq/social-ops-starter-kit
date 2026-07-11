@@ -287,6 +287,28 @@ Audit what is complete and what is missing. Then create:
 Do not publish or schedule anything. Mark uncertain claims as `needs_review`.
 ```
 
+## Connect The Tools You Already Use
+
+The kit works with zero keys. But if you already pay for a scheduler or CRM,
+connect it during onboarding so drafts can hand off the way they should. Copy
+`.env.example` to `.env` first, then paste each key into `.env` (never into
+the chat). Run `python3 scripts/doctor.py` afterward to confirm what the kit
+detected.
+
+| Tool | Env var(s) | Where the key lives |
+| --- | --- | --- |
+| Metricool | `METRICOOL_USER_TOKEN`, `METRICOOL_BLOG_ID` | Metricool → Settings → API. The blog id identifies your brand workspace. |
+| GoHighLevel | `GHL_API_KEY`, `GHL_LOCATION_ID` | Agency/Sub-account Settings → Private Integrations → create a token with the scopes you need. Location ID is under Settings → Business Profile. |
+| Zernio (formerly Late) | `ZERNIO_API_KEY` | Zernio → account settings → API keys. |
+| Beehiiv | `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID` | Beehiiv → Settings → Integrations → API. Publication ID is on the same page. |
+| Resend | `RESEND_API_KEY`, `RESEND_FROM_EMAIL` | resend.com → API Keys. The from-address must be on a domain you verified there. |
+| ManyChat | `MANYCHAT_API_KEY` | ManyChat → Settings → API. |
+
+Every other provider (research, media generation, transcription, design) is
+listed in `ENVIRONMENT.md` with what its key unlocks; add those the day a
+workflow actually needs them, not before. Connecting a key never enables live
+posting by itself: everything stays drafts-first.
+
 ## When The Manual Edges Become The Bottleneck
 
 The kit keeps publishing manual on purpose. When you want the same system
