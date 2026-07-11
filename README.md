@@ -41,6 +41,32 @@ You do not need to know how to code to use this kit.
 You paste approved drafts into your own scheduler (Metricool, Zernio, GHL,
 Buffer) yourself, or connect a key later to unlock draft-mode handoffs.
 
+## The Visual Hub
+
+The kit ships with a local dashboard that shows your whole marketing operation:
+setup progress, brand assets, the content pipeline, and connector status.
+
+```bash
+make hub
+# or: cd hub && npm install && npm run dev
+```
+
+Then open http://localhost:8799
+
+![Hub overview with a brand loaded](docs/screenshots/hub-overview.png)
+
+The hub starts neutral and **recolors itself with your brand** the moment you
+add hex colors to `brand/design.md` and drop a logo into
+`brand/assets/logos/`. Upload slots on the Brand &amp; Assets page write
+straight into the folders your agent reads:
+
+![Brand asset upload slots](docs/screenshots/hub-assets.png)
+
+The Connectors page shows every optional provider, whether its key is present
+in `.env` (true/false only, values are never displayed), and what connecting
+it unlocks. Everything runs locally; nothing is hosted or sent anywhere. See
+`hub/README.md`.
+
 ## Try It In 90 Seconds
 
 No API keys required.
