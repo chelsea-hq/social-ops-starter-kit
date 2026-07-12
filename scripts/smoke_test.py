@@ -110,6 +110,12 @@ def main() -> int:
         external_context = dest / ".agents" / "product-marketing.md"
         if not external_context.exists():
             raise FileNotFoundError("external marketing context export was not generated")
+        marketing_loop_skill = dest / "skills" / "marketing-loop-operator" / "SKILL.md"
+        if not marketing_loop_skill.exists():
+            raise FileNotFoundError("marketing-loop-operator skill is missing from the package")
+        marketing_loop_template = dest / "templates" / "marketing-loop.md"
+        if not marketing_loop_template.exists():
+            raise FileNotFoundError("marketing-loop template is missing from the package")
         shortform_manifest = dest / "content" / "scheduled" / "smoke-founder-interview-scheduler-manifest.json"
         if not shortform_manifest.exists():
             raise FileNotFoundError("shortform scheduler manifest was not generated")

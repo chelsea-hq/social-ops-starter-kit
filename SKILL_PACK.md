@@ -56,6 +56,7 @@ For a compact first share:
 - `brand-kit-builder`
 - `content-engine`
 - `content-qa`
+- `marketing-loop-operator`
 - `social-approval-operator`
 - `approval-gallery-builder`
 - `provider-readiness-auditor`

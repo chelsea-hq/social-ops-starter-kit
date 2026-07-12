@@ -59,6 +59,8 @@ This starter kit includes a complete, approval-first content operating system.
 - `templates/`: reusable starting points for common assets.
 - `templates/marketing-context.md`: positioning, audience, proof, objections,
   customer language, channel rules, and approval context for downstream skills.
+- `templates/marketing-loop.md`: recurring review contract with cadence,
+  action conditions, self-checks, state, deduplication, stop rules, and approval.
 - `templates/content-matrix.md`: pillar-to-idea planning grid for platform-native
   content ideas.
 - `templates/post-scorecard.md`: readiness review for social posts, scripts,
@@ -96,6 +98,7 @@ This starter kit includes a complete, approval-first content operating system.
 - SEO/AEO audit.
 - Integration operator.
 - Content QA.
+- Marketing loop operator.
 - Creative intake.
 - Video reference analyst.
 - B-roll planner.

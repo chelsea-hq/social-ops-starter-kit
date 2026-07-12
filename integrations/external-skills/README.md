@@ -30,7 +30,7 @@ default is:
 From the starter-kit root:
 
 ```bash
-npx skills add coreyhaines31/marketingskills --skill product-marketing social content-strategy ai-seo lead-magnets copywriting copy-editing
+npx skills add coreyhaines31/marketingskills --skill product-marketing customer-research marketing-loops launch offers cro onboarding analytics ab-testing
 ```
 
 Or list available skills first:
@@ -42,6 +42,12 @@ npx skills add coreyhaines31/marketingskills --list
 The upstream installer writes to `.agents/skills/` and may symlink into
 `.claude/skills/` for Claude Code compatibility. This kit ignores those folders
 so friends do not accidentally publish a local external install.
+
+The first group above fills strategic and measurement gaps without replacing
+Marketing Hub's native content-production skills. Install `social`, `video`,
+`content-strategy`, `copywriting`, `copy-editing`, or `image` only when you
+deliberately want a second opinion. Those skills overlap with this kit's
+content engine, video pipeline, graphics system, and approval rules.
 
 ## Export Marketing Hub Context
 
@@ -67,12 +73,19 @@ contain private brand details.
 | If you are doing this in Marketing Hub | Optional external skill |
 | --- | --- |
 | Brand and positioning setup | `product-marketing` |
+| Customer-language and objection synthesis | `customer-research` |
+| Approval-gated recurring reviews | `marketing-loops` |
+| Launch and offer planning | `launch`, `offers` |
 | Campaign planning | `content-strategy` |
 | Social drafts and repurposing | `social` |
 | SEO/AEO/GEO planning | `ai-seo`, `seo-audit`, `schema` |
 | Lead magnet or resource funnel | `lead-magnets`, `free-tools`, `emails` |
 | Landing page or conversion review | `cro`, `copywriting`, `copy-editing` |
 | Sales handoff or RevOps package | `revops`, `sales-enablement`, `cold-email` |
+
+External instructions never override this kit's approval gates. A skill may
+draft a recommendation, but it may not publish, schedule, send, spend, or
+mutate an external system without explicit approval.
 
 ## If You Want To Vendor Exact Files
 
