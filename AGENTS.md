@@ -16,6 +16,15 @@ You are helping run a content operating system, not just generating copy.
 - Use `creative-intake` before vague creative production.
 - Use `provider-readiness-auditor` before workflows that need external keys.
 - Use checkpoint-style records for long video or funnel builds.
+- After creating or revising assets, use `approval-gallery-builder` to include
+  every deliverable and its copy in the active brand's batch, then build and open
+  the review page with `--open` before asking for approval. Include the actual
+  file link in the handoff. If the environment blocks opening, say so; never
+  bypass its policy or claim the preview opened. Read `playbooks/approval-gallery.md`.
+- Write without em or en dashes. Prefer commas, colons, parentheses, or separate
+  sentences. Run `voice-polish` then `content-qa` on captions, scripts, blogs,
+  newsletters, and on-screen copy. Preserve source quotations; flag conflicts
+  for review instead of silently altering the source.
 - Keep all live actions dry-run unless the user explicitly asks otherwise.
 - Ask for approval before publishing, scheduling, sending, DMing, emailing, or
   mutating a CRM.

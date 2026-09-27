@@ -29,7 +29,8 @@ This starter kit includes a complete, approval-first content operating system.
 
 - `scripts/render_brand_graphics.py`: renders sample graphics (quote card,
   stat callout, cover) in the active brand's own colors into
-  `content/renders/brand-preview/` and rebuilds the approval gallery. Zero
+  `content/review/assets/brand-preview/<brand>/` and builds a separate review
+  page. Use `--open` to view it. Zero
   dependencies, no keys; this is the first-run "see your brand working"
   moment after "Set me up".
 - `scripts/install_skills.py`: copies the skill pack and brand templates into
@@ -88,6 +89,10 @@ This starter kit includes a complete, approval-first content operating system.
 - Content calendar.
 - Repurpose longform.
 - Video repurpose.
+- Product video: approved product evidence to storyboard, motion/audio plan,
+  multi-format production, encoded-file QA, and a review packet. Its story and
+  production guides, brief/review template, and source note are self-contained
+  under `skills/product-video/`. Rendering tools are separate prerequisites.
 - ffmpeg operator.
 - Remotion renderer.
 - HTML graphics renderer.
@@ -95,6 +100,7 @@ This starter kit includes a complete, approval-first content operating system.
 - Approval gallery builder.
 - SEO/AEO audit.
 - Integration operator.
+- Voice polish: no-dash prose editing before content QA.
 - Content QA.
 - Creative intake.
 - Video reference analyst.
@@ -169,7 +175,9 @@ All integrations are dry-run by default.
   and large media.
 - `.sensitive-terms.example`: local private-term scan setup.
 - `scripts/scan_sensitive.py`: likely secret and private-term scanner.
-- `scripts/build_approval_gallery.py`: local HTML approval gallery generator.
+- `scripts/build_approval_gallery.py` and `scripts/review/`: portable asset
+  review with full copy/media previews, revision-aware decisions, no-dash checks,
+  and JSON/Markdown receipts. `--open` requests a local browser preview.
 - `scripts/doctor.py`: local readiness and provider configuration check.
 - `scripts/release_audit.py`: public-release audit for obvious provenance and
   packaging risks.

@@ -31,3 +31,8 @@ Generate platform-native drafts. Include:
 
 Write drafts to `content/drafts/` unless the user asks for inline output.
 
+Use `voice-polish`, then `content-qa`. Generated copy must have no em or en
+dashes, including headlines, scripts, and captions. When creating files, finish
+with `approval-gallery-builder`: include all deliverables in the active brand's
+manifest and open the review page before asking for approval. Inline-only
+requests can be reviewed in the conversation.

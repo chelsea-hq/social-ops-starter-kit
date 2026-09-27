@@ -53,6 +53,9 @@ content/renders/**
 content/review/index.html
 content/review/state.json
 content/review/assets.json
+# Generated named batches contain working copy and local review details.
+content/review/*.html
+content/review/*.json
 content/review/assets/**
 !content/review/assets/
 !content/review/assets/.gitkeep

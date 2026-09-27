@@ -37,9 +37,13 @@ List tones, phrases, or habits to avoid.
 
 ## Content Rhythm
 
+Use commas, colons, parentheses, or full stops instead of em or en dashes.
+Use plain, specific language. Avoid filler, fake urgency, generic openers, and
+repeated sentence patterns. Review copy inside graphics and videos as well as
+the accompanying text. Preserve source quotations and flag any style conflict.
+
 - Sentence length:
 - Paragraph length:
 - Use of first person:
 - Use of humor:
 - Use of technical detail:
-

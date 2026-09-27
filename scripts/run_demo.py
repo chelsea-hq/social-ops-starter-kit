@@ -7,7 +7,7 @@ import argparse
 import json
 from pathlib import Path
 
-from build_approval_gallery import build_page
+from build_approval_gallery import build_page, open_review, safe_write_review
 
 
 DEMO_ASSETS = [
@@ -59,17 +59,17 @@ def main() -> int:
     parser.add_argument("--root", default=".", help="Starter-kit root")
     parser.add_argument("--brand", default="Harbor Desk Studio", help="Demo brand name")
     parser.add_argument("--title", default="Marketing Hub Demo Approval Gallery", help="Gallery title")
+    parser.add_argument("--open", action="store_true", help="Open the demo for review")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
     review_dir = root / "content" / "review"
     assets_dir = review_dir / "assets"
-    assets_dir.mkdir(parents=True, exist_ok=True)
 
     manifest = []
     for item in DEMO_ASSETS:
         path = assets_dir / item["filename"]
-        path.write_text(svg_card(item["headline"], item["body"], item["accent"]))
+        safe_write_review(review_dir, f"assets/{path.name}", svg_card(item["headline"], item["body"], item["accent"]))
         manifest.append(
             {
                 "id": path.stem,
@@ -81,13 +81,14 @@ def main() -> int:
             }
         )
 
-    (review_dir / "assets.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    output = review_dir / "index.html"
-    output.write_text(build_page(manifest, brand=args.brand, title=args.title))
+    safe_write_review(review_dir, "assets.json", json.dumps(manifest, indent=2) + "\n")
+    output = safe_write_review(review_dir, "index.html", build_page(manifest, brand=args.brand, title=args.title, review_dir=review_dir))
 
     print(f"Demo assets written to {assets_dir}")
     print(f"Approval gallery written to {output}")
     print("Open content/review/index.html in a browser to try approve/revise/export.")
+    if args.open:
+        open_review(output)
     return 0
 
 

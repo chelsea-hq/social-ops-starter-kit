@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'sha256-@@STYLE_HASH@@'; script-src 'sha256-@@SCRIPT_HASH@@'; base-uri 'none'; form-action 'none'">
+  <title>@@TITLE@@</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+  <main class="workspace">
+    <header class="page-header">
+      <div><p class="eyebrow" id="brand"></p><h1 id="batch"></h1>
+        <p class="intro">Take a look. Leave a note. Decide what is ready.</p></div>
+      <button id="export" class="secondary">Save review</button>
+    </header>
+    <div class="progress-row"><p id="counts" role="status"></p>
+      <p class="quiet">Your decisions stay in this browser. Nothing is published.</p></div>
+    <progress id="progress" value="0" max="1" aria-label="Review progress"></progress>
+    <p id="storage-warning" class="notice" role="alert" hidden></p>
+    <p id="batch-warning" class="notice" role="alert" hidden></p>
+    <section class="filters" aria-label="Find assets">
+      <div class="search-field"><label for="search">Find an asset</label><input id="search" type="search" placeholder="Search title, copy, or platform"></div>
+      <div><label for="status-filter">Review status</label><select id="status-filter"><option value="all">All statuses</option><option value="pending">Needs review</option><option value="approved">Approved</option><option value="revise">Needs changes</option><option value="rejected">Rejected</option></select></div>
+      <div><label for="type-filter">Asset type</label><select id="type-filter"><option value="all">All types</option><option value="image">Graphics</option><option value="video">Videos</option><option value="audio">Audio</option><option value="text">Written content</option><option value="document">PDFs</option></select></div>
+    </section>
+    <p id="result-count" class="quiet" role="status"></p>
+    <section id="grid" class="grid" aria-label="Assets to review"></section>
+    <section id="empty" class="empty" hidden><h2 id="empty-title"></h2><p id="empty-copy"></p><button id="clear-filters" hidden>Clear filters</button></section>
+    <footer><p>Review the exact copy and visuals. Save your review to share decisions with your assistant.</p><button id="reset" class="text-button">Reset this batch</button></footer>
+  </main>
+  <dialog id="review-dialog" aria-labelledby="review-title" aria-describedby="review-position">
+    <div class="dialog-top"><p id="review-position" class="quiet"></p><button id="close-review" aria-label="Close asset review">Close</button></div>
+    <div class="review-layout">
+      <div id="preview" class="preview" tabindex="0" aria-label="Asset preview"></div>
+      <section class="review-detail">
+        <p id="review-platform" class="eyebrow"></p><h2 id="review-title"></h2><p id="review-status" class="badge"></p>
+        <p id="review-context"></p>
+        <div id="caption-section" hidden><h3>Caption / accompanying copy</h3><pre id="caption" class="copy"></pre></div>
+        <div id="copy-warning" class="notice" hidden><h3>Copy needs a fix</h3><ul id="copy-issues"></ul><p>Update the source, then rebuild this review.</p></div>
+        <p id="media-warning" class="notice" role="alert" hidden>Preview could not load. Open the original file to check it, then fix the format and rebuild before approving.</p>
+        <label id="visual-check" class="check-row" hidden><input id="copy-checked" type="checkbox">I checked the full asset, including baked-in text, captions, and audio, for accuracy and unwanted dashes.</label>
+        <label for="review-note">Feedback for the next version</label>
+        <textarea id="review-note" rows="3" placeholder="What would you like changed?"></textarea>
+        <p id="note-hint" class="quiet">Notes save as you type.</p>
+        <div class="decision-actions"><button id="approve" class="primary" data-decision="approved">Approve</button><button data-decision="revise">Needs changes</button><button data-decision="rejected">Reject</button></div>
+        <p id="decision-feedback" role="status"></p>
+        <div class="detail-links"><button id="undo" class="text-button">Undo decision</button><a id="original" target="_blank" rel="noopener noreferrer">Open original file</a></div>
+      </section>
+    </div>
+    <div class="dialog-bottom"><button id="previous">Previous asset</button><button id="next">Next asset</button></div>
+  </dialog>
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <div class="dialog-top"><h2 id="export-title">Save your review</h2><button id="close-export">Close</button></div>
+    <p>Download your decisions or copy the summary back to your assistant. This saves a review receipt. Publishing still needs your separate go-ahead.</p>
+    <div class="export-actions"><button id="download-json" class="primary">Download decisions</button><button id="download-md">Download summary</button><button id="copy-summary">Copy summary</button></div>
+    <p id="export-feedback" role="status"></p><label for="export-text">Review summary</label><textarea id="export-text" rows="12" readonly></textarea>
+  </dialog>
+  <noscript><p class="notice">Enable JavaScript in this local page to preview assets and save decisions.</p></noscript>
+  <script id="review-data" type="application/json">@@DATA@@</script>
+  <script>@@SCRIPT@@</script>
+</body>
+</html>

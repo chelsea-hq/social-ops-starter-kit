@@ -10,17 +10,19 @@ SOURCE_URL ?= https://www.youtube.com/watch?v=example
 SOURCE_SLUG ?= founder-interview
 SHORTFORM_PLATFORMS ?= TikTok, Instagram Reels, YouTube Shorts
 
-.PHONY: doctor demo audit scan pycheck check smoke package clean-demo create-brand onboard export-marketing-context shortform-package brand-graphics
+.PHONY: doctor demo review audit scan pycheck test check smoke package clean-demo create-brand onboard export-marketing-context shortform-package brand-graphics
 
 brand-graphics:
-	$(PYTHON) scripts/render_brand_graphics.py
+	$(PYTHON) scripts/render_brand_graphics.py --open
 
 doctor:
 	$(PYTHON) scripts/doctor.py
 
 demo:
-	$(PYTHON) scripts/run_demo.py
-	@echo "Open content/review/index.html in a browser to review the demo."
+	$(PYTHON) scripts/run_demo.py --open
+
+review:
+	$(PYTHON) scripts/build_approval_gallery.py --brand "$(BRAND_NAME)" --open
 
 audit:
 	$(PYTHON) scripts/release_audit.py
@@ -31,7 +33,11 @@ scan:
 pycheck:
 	$(PYTHON) -m py_compile scripts/*.py
 
-check: pycheck doctor audit scan
+test:
+	$(PYTHON) -m unittest discover -s tests -v
+	node --test tests/review.test.cjs
+
+check: pycheck test doctor audit scan
 
 smoke:
 	$(PYTHON) scripts/smoke_test.py

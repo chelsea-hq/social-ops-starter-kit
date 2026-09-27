@@ -26,8 +26,8 @@ is still the unfilled template, the first job is onboarding, in this order:
    headshots in `brand/assets/photos/founder/`, product shots in
    `brand/assets/photos/product/`, fonts in `brand/assets/fonts/`.
 4. Show the visual payoff: run
-   `python3 scripts/render_brand_graphics.py` and tell the user to open
-   `content/review/index.html`. They should see sample graphics in their own
+   `python3 scripts/render_brand_graphics.py --open` and include the review
+   file link printed by the command. They should see sample graphics in their own
    colors within the first ten minutes.
 5. Ask which tools they already use, by name: Metricool, GoHighLevel,
    Zernio (or Late), Beehiiv, Resend, ManyChat, anything else from
@@ -84,3 +84,14 @@ The human must approve:
 
 Prefer practical, specific content. Avoid generic AI marketing language,
 corporate filler, fake urgency, and unsupported claims.
+
+Use commas, colons, parentheses, or separate sentences instead of em or en
+dashes. Run `voice-polish` and `content-qa` before review, including captions,
+scripts, and on-screen text. Flag quoted-source conflicts without rewriting
+source material silently.
+
+After making or revising assets, use `approval-gallery-builder` to build and
+open the active brand's batch with `--open` before requesting approval. Include
+written drafts as well as media, captions, and source context. Provide the actual
+file link. If browser opening is blocked, report it without bypassing the policy.
+See `playbooks/approval-gallery.md` for the manifest and review receipt contract.

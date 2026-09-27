@@ -12,16 +12,18 @@ Usage:
 
 Reads: brand/brand-profile.md (name, tagline, offer) and brand/design.md
 (hex colors; first three non-grey hexes become primary/secondary/accent).
-Writes: content/review/assets/brand-preview/*.svg and refreshes
-content/review/index.html. Python 3.9+, stdlib only.
+Writes: content/review/assets/brand-preview/<brand>/*.svg and a separate
+content/review/brand-preview-<brand>.html. Add --open to preview. Python 3.9+, stdlib only.
 """
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import subprocess
 import sys
 from pathlib import Path
+from build_approval_gallery import safe_write_review
 
 DEFAULT_PALETTE = ("#4f46e5", "#0ea5a4", "#f59e0b")
 HEX_RE = re.compile(r"#([0-9a-fA-F]{6})\b")
@@ -136,6 +138,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", default=".", help="Starter-kit root")
     parser.add_argument("--brand", default="", help="Brand slug (brands/<slug>/)")
+    parser.add_argument("--open", action="store_true", help="Open the graphics for review")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -162,28 +165,29 @@ def main() -> int:
         print("note: no colors found in design.md yet; using placeholder palette")
 
     review_dir = root / "content" / "review"
-    # A stale demo manifest would win over the folder scan, and the fictional
-    # demo cards would dilute the "your brand" moment: clear both.
-    manifest = review_dir / "assets.json"
-    if manifest.exists():
-        manifest.unlink()
-        print("removed stale content/review/assets.json (demo manifest)")
-    for old in (review_dir / "assets").glob("demo-*.svg"):
-        old.unlink()
-        print(f"removed demo asset {old.name}")
-
-    out_dir = review_dir / "assets" / "brand-preview"
-    out_dir.mkdir(parents=True, exist_ok=True)
+    # Keep previews separate from campaigns and from other brands' previews.
+    preview_slug = args.brand or "default"
+    if not re.fullmatch(r"[a-zA-Z0-9_-]+", preview_slug):
+        print("error: brand slug must use letters, numbers, hyphens, or underscores", file=sys.stderr)
+        return 1
+    out_dir = review_dir / "assets" / "brand-preview" / preview_slug
     outputs = {
         "quote-card-1080.svg": quote_card(name, tagline, primary, accent),
         "stat-callout-1080.svg": stat_card(
-            name, "3x", "more content shipped from the exact same raw material", primary, accent
+            name, "01", "One clear idea. One useful next step.", primary, accent
         ),
         "cover-1200x627.svg": cover(name, tagline, primary, secondary),
     }
     for filename, svg in outputs.items():
-        (out_dir / filename).write_text(svg, encoding="utf-8")
+        safe_write_review(review_dir, (out_dir / filename).relative_to(review_dir).as_posix(), svg)
         print(f"wrote {out_dir / filename}")
+
+    manifest_name = f"brand-preview-{preview_slug}.json"
+    output_name = f"brand-preview-{preview_slug}.html"
+    manifest = [{"id": filename, "path": (out_dir / filename).relative_to(review_dir).as_posix(),
+                 "notes": "Sample brand layout for review. Confirm all copy before use."}
+                for filename in outputs]
+    safe_write_review(review_dir, manifest_name, json.dumps(manifest, indent=2) + "\n")
 
     gallery = subprocess.run(
         [
@@ -195,7 +199,9 @@ def main() -> int:
             name,
             "--title",
             f"{name} Brand Preview",
-        ],
+            "--manifest", manifest_name,
+            "--output", output_name,
+        ] + (["--open"] if args.open else []),
         capture_output=True,
         text=True,
     )
@@ -204,7 +210,7 @@ def main() -> int:
         print(gallery.stderr.strip(), file=sys.stderr)
         return gallery.returncode
 
-    print(f"open {root / 'content' / 'review' / 'index.html'} to review")
+    print(f"Review: {review_dir / output_name}")
     return 0
 
 

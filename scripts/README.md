@@ -29,11 +29,13 @@ run_demo.py
   Generate a zero-key demo approval gallery from fictional assets.
 
 smoke_test.py
-  Export the committed repo to a temporary folder and run the friend path.
+  Export the current tracked and unignored files to a temporary folder and run the friend path.
 
 build_approval_gallery.py
   Generate content/review/index.html from content/review/assets.json or
-  content/review/assets/.
+  content/review/assets/. Add --open to view it. Named --manifest and --output
+  options keep different brand/campaign batches separate. Its resources in
+  scripts/review/ are embedded into the generated standalone page.
 
 scan_sensitive.py
   Scan the kit for likely secrets and configured private terms before sharing.
@@ -66,11 +68,10 @@ export-approved
 
 ```bash
 python3 scripts/doctor.py
-python3 scripts/run_demo.py
+python3 scripts/run_demo.py --open
 python3 scripts/onboard.py
 python3 scripts/export_marketing_context.py --brand example-brand
 python3 scripts/create_shortform_package.py --brand example-brand --title "Founder Interview" --source-url "https://www.youtube.com/watch?v=example"
-open content/review/index.html
 ```
 
 Or:
@@ -115,3 +116,10 @@ bash scripts/package_starter_kit.sh
 If this folder has been initialized as a git repo and has at least one commit,
 the package script archives committed files only. It refuses to package a dirty
 worktree unless `MARKETING_HUB_ALLOW_DIRTY_PACKAGE=true` is set for a local draft.
+
+## Review regression checks
+
+`make test` runs Python unittest and Node built-in tests for review isolation,
+revision changes, copy checks, safe paths, exports, storage failure, and installer
+portability. Node 22+ is a development test tool; the gallery itself only needs
+Python 3.9+ to build and a modern browser to review. No npm install is needed.

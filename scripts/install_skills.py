@@ -91,6 +91,9 @@ def main() -> int:
 
     for name in ("render_brand_graphics.py", "build_approval_gallery.py"):
         copy_file(kit / "scripts" / name, target / "scripts" / name)
+    for src in (kit / "scripts" / "review").glob("*"):
+        if src.is_file():
+            copy_file(src, target / "scripts" / "review" / src.name)
 
     print(f"installed {installed} files into {target} ({skipped} already existed)")
     print("next: open the folder in Claude Code and type “Set me up”")

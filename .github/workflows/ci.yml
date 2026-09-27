@@ -16,9 +16,16 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Set up review-test runtime
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Run checks
         run: |
           python3 -m py_compile scripts/*.py
+          python3 -m unittest discover -s tests -v
+          node --test tests/review.test.cjs
           python3 scripts/doctor.py
           python3 scripts/run_demo.py
           python3 scripts/release_audit.py

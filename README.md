@@ -71,8 +71,7 @@ No API keys required.
 
 ```bash
 python3 scripts/doctor.py
-python3 scripts/run_demo.py
-open content/review/index.html
+python3 scripts/run_demo.py --open
 ```
 
 Or, if you use `make`:
@@ -81,6 +80,11 @@ Or, if you use `make`:
 make check
 make demo
 ```
+
+After making real assets, the assistant opens a review page with large previews,
+full blog/newsletter copy, captions, feedback, and approval controls. Choose
+**Save review** to return your decisions. Generated copy is checked for em and en
+dashes before approval. [See the review workflow](playbooks/approval-gallery.md).
 
 The demo creates a local approval gallery from fictional assets. Nothing is
 posted, uploaded, emailed, or sent anywhere.
@@ -237,8 +241,7 @@ Useful files:
 Generate the local approval gallery:
 
 ```bash
-python3 scripts/run_demo.py
-open content/review/index.html
+python3 scripts/run_demo.py --open
 ```
 
 </details>
@@ -313,6 +316,24 @@ The safe pattern is:
 
 ## The Stack And The Knowledge
 
+### Product Videos
+
+Use [`product-video`](skills/product-video/SKILL.md) for branded product
+overviews, feature demos, launch explainers, and shorter social versions.
+It adds a source ledger, an approval-ready storyboard, motion/audio guidance,
+encoded-video QA, channel-specific copy, and a local review packet.
+
+Try: **"Use product-video to plan a 30-second overview from these approved
+screenshots. Follow our brand files and show me the storyboard first."**
+
+This is a portable agent workflow with its own guides and template. Rendering
+uses tools available in the workspace, such as ffmpeg or Playwright/Chromium;
+it does not bundle a renderer or install dependencies. Planning works without
+provider keys. Production, paid services, and publishing retain their approval
+boundaries.
+
+### Included Resources
+
 The skills are the product, but the operating knowledge is the moat you get
 for free:
 
@@ -324,7 +345,7 @@ for free:
   (`integrations/zernio-late/zernio_post.py` is the working reference).
 - `playbooks/`: the repeatable workflows (intake to brief, longform to
   shortform, render specs, approval packets).
-- `skills/`: 21 portable agent skills, from brand interview to a full week
+- `skills/`: 23 portable agent skills, from brand interview to a full week
   of content from one transcript (`skills/week-of-content-engine/`).
 
 ## Folder Map
@@ -370,7 +391,7 @@ This kit includes the operating lanes for:
 - Remotion programmable video renders,
 - Hyperframes-compatible motion/video automation,
 - HTML/Playwright graphics,
-- static approval galleries with yes/no/revise/schedule decisions,
+- local asset review with full previews, notes, and approve/revise/reject decisions,
 - GHL/Late/Drive/Beehiiv/Resend/ManyChat dry-run adapter plans,
 - BYOK placeholders for Apify, Kie.ai, Hyperframes, Exa, Supadata, Firecrawl,
   Pexels, Pixabay, X/ADHX, fal.ai, Runway, HeyGen, Suno, Canva, Gamma, Adobe,

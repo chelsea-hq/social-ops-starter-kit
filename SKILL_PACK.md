@@ -55,6 +55,7 @@ For a compact first share:
 - `creative-intake`
 - `brand-kit-builder`
 - `content-engine`
+- `voice-polish`
 - `content-qa`
 - `social-approval-operator`
 - `approval-gallery-builder`
@@ -63,10 +64,24 @@ For a compact first share:
 
 ## Video Repurposing Skill Bundle
 
+For a new product overview or feature demonstration, start with `product-video`.
+Its original instructions add active-brand intake, an evidence ledger,
+storyboard approval, multi-format production guidance, and review/measurement
+notes. It contains no copied implementation or media from its source reference;
+see `skills/product-video/SOURCE.md`.
+
+Copy the whole `skills/product-video/` directory for portable use, including its
+`references/` and `templates/`. The existing `scripts/install_skills.py` already
+includes it when installing the full pack. It works with Claude Code or Codex
+when the environment can access files and run the selected local tools.
+No dependencies or provider accounts are installed by the skill. A portable
+install without gallery tooling can still deliver a Markdown review packet.
+
 Use this bundle when the user wants the full repurposing pipeline with source
 intake, clip selection, intros, outros, captions, logo watermarking, lower
 thirds, formatted exports, approval, and Drive delivery:
 
+- `product-video`
 - `repurpose-longform`
 - `video-repurpose`
 - `video-reference-analyst`
