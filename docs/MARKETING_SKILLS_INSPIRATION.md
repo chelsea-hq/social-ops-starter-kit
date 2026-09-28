@@ -76,6 +76,14 @@ not bundled source material.
    A later version can add GitHub Issue templates, owners, review queues, and
    weekly audits for teams running multiple campaigns or brands.
 
+8. Disciplined marketing loops.
+
+   Repeating work needs a real signal, realistic cadence, self-check, stored
+   state, deduplication, cooldown, stop conditions, and an approval boundary.
+   The kit now provides an original local contract in
+   `skills/marketing-loop-operator/` and `templates/marketing-loop.md` instead
+   of bundling external loop instructions.
+
 ## Near-Term Implementation
 
 Add these first because they make the kit more powerful without requiring new
@@ -85,6 +93,7 @@ accounts, keys, or live actions:
 - `templates/ai-visibility-audit.md`
 - `templates/post-scorecard.md`
 - `templates/content-matrix.md`
+- `templates/marketing-loop.md`
 
 Then update the onboarding docs so a new user understands that the flow is:
 

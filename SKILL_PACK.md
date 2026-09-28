@@ -57,6 +57,7 @@ For a compact first share:
 - `content-engine`
 - `voice-polish`
 - `content-qa`
+- `marketing-loop-operator`
 - `social-approval-operator`
 - `approval-gallery-builder`
 - `provider-readiness-auditor`
